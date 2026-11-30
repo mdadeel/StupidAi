@@ -1,0 +1,594 @@
+{
+  "documents": [
+    {
+      "_id": "seed-rulebook-doc-1",
+      "id": "seed-rulebook-doc-1",
+      "title": "University Residence and Housing Regulations",
+      "filename": "university_housing_handbook.pdf",
+      "pageCount": 42,
+      "status": "ready",
+      "fileHash": "b5056abff5bc590b6dc93897199da762591a6eccab3126f926ed5d1c7b1e7e87",
+      "createdAt": "2026-11-30T18:24:22.951Z",
+      "scanStatus": "completed",
+      "suggestedQuestions": [
+        "What happens if I fail to vacate within 24 hours?",
+        "Are there any mandatory cleaning surcharges or fees?",
+        "Can university staff enter my room without notice?",
+        "What is the deadline for housing renewal?",
+        "What is the policy on swimming pools or pet alligators?"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "_id": "5a3e3efc-bdc6-47bb-946b-25b0c652bb4a",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 1,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nUNIVERSITY RESIDENCE AND HOUSING REGULATIONS\nThis handbook sets forth the official policies, rules, and residential requirements governing all student\naccommodation. Every resident student is legally bound by these terms.\nPage 1 of 42",
+      "wordCount": 41
+    },
+    {
+      "_id": "4d0b5396-bd41-41cb-a52f-ae95e69389ea",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 2,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 1: GENERAL ELIGIBILITY AND ADMISSION\nTo qualify for campus residential status, a student must be enrolled in at least twelve credit units per semester and\nremain in good academic standing.\nPage 2 of 42",
+      "wordCount": 43
+    },
+    {
+      "_id": "b15b0f00-f575-4de7-8330-712f33105489",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 3,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 2: OCCUPANCY PERIOD AND CHECK-IN\nOccupancy begins at 09:00 on the designated move-in day. Early move-in requests must be submitted fourteen\nbusiness days in advance.\nPage 3 of 42",
+      "wordCount": 38
+    },
+    {
+      "_id": "994a8ff3-afd8-4c8c-a05c-a3dcc12f503c",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 4,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 3: ROOM ASSIGNMENTS AND TRANSFERS\nRoom allocations are determined based on seniority, health accommodations, and application timestamps.\nUnapproved room swaps will not be tolerated.\nPage 4 of 42",
+      "wordCount": 37
+    },
+    {
+      "_id": "0d6367da-9974-4fd9-bfe3-5b779e36eb97",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 5,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 4: PAYMENT SCHEDULE AND BILLING\nHousing fees are assessed on a per-semester basis and are payable through the student bursar portal prior to the\nstart of classes.\nPage 5 of 42",
+      "wordCount": 40
+    },
+    {
+      "_id": "4db89939-18c0-47fd-97bd-d0b084c83c2c",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 6,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 5: SECURITY DEPOSIT REQUIREMENTS\nAll residents must maintain a refundable security deposit of $500 on file. Deductions will be assessed for any\nphysical damages beyond ordinary wear and tear.\nPage 6 of 42",
+      "wordCount": 42
+    },
+    {
+      "_id": "a7a7497d-dcd6-40bb-b3d1-c6999164c71e",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 7,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 6: QUIET HOURS AND COURTESY POLICY\nQuiet hours are observed Sunday through Thursday from 22:00 to 07:00, and Friday through Saturday from 23:00\nto 08:00. Courtesy hours are in effect 24 hours a day.\nPage 7 of 42",
+      "wordCount": 47
+    },
+    {
+      "_id": "9acd5c34-ecc8-4d4a-9ec6-f8901cf88f21",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 8,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 7: GUEST AND VISITATION POLICIES\nNon-resident guests must be registered at the security desk and must be accompanied by their student host at all\ntimes. Overnight guest stays are limited to two consecutive nights.\nPage 8 of 42",
+      "wordCount": 47
+    },
+    {
+      "_id": "9abdf7e2-61de-4592-83d7-f7d5bf831e72",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 9,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 8: ELECTRICAL APPLIANCES AND SAFETY\nHigh-wattage appliances including hot plates, halogen lamps, and space heaters are strictly prohibited in\nresidence hall bedrooms due to fire safety codes.\nPage 9 of 42",
+      "wordCount": 40
+    },
+    {
+      "_id": "c667ff7e-7768-464b-a2a2-26025eb130ab",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 10,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 9: SMOKING, VAPING, AND OPEN FLAMES\nAll university housing facilities are 100% smoke-free environments. Candles, incense, and open flames are subject\nto immediate confiscation.\nPage 10 of 42",
+      "wordCount": 37
+    },
+    {
+      "_id": "d1363b81-16ce-4230-9458-a884f30f1f93",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 11,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 10: ALCOHOL AND SUBSTANCE RESTRICTIONS\nPossession or consumption of alcoholic beverages by individuals under legal age is prohibited. Common-source\nalcohol containers such as kegs are banned.\nPage 11 of 42",
+      "wordCount": 39
+    },
+    {
+      "_id": "1c9fdc1c-acbc-4fdc-9852-c5ab404a0dbd",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 12,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 11: PETS AND ANIMAL REGULATIONS\nOnly non-carnivorous fish in aquariums under ten gallons are permitted. Approved service and assistance animals\nmust be pre-registered with Disability Services.\nPage 12 of 42",
+      "wordCount": 39
+    },
+    {
+      "_id": "30f216aa-5e34-47b5-a46d-2d25e77dfc08",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 13,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 12: ROOM CLEANLINESS AND HYGIENE\nResidents are responsible for maintaining reasonable standards of sanitary cleanliness within private bedrooms\nand shared suite bathrooms.\nPage 13 of 42",
+      "wordCount": 35
+    },
+    {
+      "_id": "15b4318c-0a8b-4f57-b494-3d71075367a4",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 14,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 13: TRASH DISPOSAL AND RECYCLING\nAll refuse must be deposited in designated exterior dumpsters. Leaving garbage bags in interior hallways\nconstitutes a health violation.\nPage 14 of 42",
+      "wordCount": 37
+    },
+    {
+      "_id": "8df56fcc-5aaa-4259-9e46-f5d7566e9b12",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 15,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 14: INTERNET USAGE AND NETWORK SECURITY\nCampus network connectivity is provided for academic purposes. Commercial operations, torrenting copyrighted\nmedia, and network tampering are prohibited.\nPage 15 of 42",
+      "wordCount": 37
+    },
+    {
+      "_id": "eca14ff6-eedf-4e51-8ee6-17a761d4fb5b",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 16,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 15: KEYS, ACCESS CARDS, AND LOCKOUTS\nDuplication of room keys is strictly forbidden. Residents will receive one complimentary lockout assistance per\nterm; subsequent lockouts incur administrative fees.\nPage 16 of 42",
+      "wordCount": 40
+    },
+    {
+      "_id": "15661688-3ee5-4b95-ab6a-c0685d6f0f8c",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 17,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 16: PARKING AND VEHICLE STORAGE\nVehicle permits are issued through Parking Services. Bicycles must be secured in exterior bike racks or designated\nindoor storage sheds.\nPage 17 of 42",
+      "wordCount": 38
+    },
+    {
+      "_id": "81758be6-a241-45e9-8559-c2c4303bb7c6",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 18,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 17: COMMON AREA FURNITURE AND AMENITIES\nLounge chairs, study tables, and recreation equipment must remain within designated common rooms and cannot\nbe relocated to private quarters.\nPage 18 of 42",
+      "wordCount": 39
+    },
+    {
+      "_id": "5102a2d8-7b9c-435b-893a-abf269a5b70c",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 19,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 18: COOKING IN SHARED KITCHENS\nCooking is restricted to community kitchen spaces equipped with ventilation hoods. Unattended cookware will be\ndisconnected by residential staff.\nPage 19 of 42",
+      "wordCount": 37
+    },
+    {
+      "_id": "ecd19d14-b393-4284-ac76-f9bfb1eaccf0",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 20,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 19: FACILITY REPAIR REQUESTS\nRoutine maintenance requests should be submitted electronically via the facilities portal. Emergency repairs\nshould be reported by phone immediately.\nPage 20 of 42",
+      "wordCount": 36
+    },
+    {
+      "_id": "5250be36-86a1-4cda-950c-71260358fbc8",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 21,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 20: PEST CONTROL AND PREVENTION\nResidents must cooperate with university pest control inspections and follow preparation guidelines when\neradication measures are scheduled.\nPage 21 of 42",
+      "wordCount": 35
+    },
+    {
+      "_id": "91238798-d165-4d39-9eb3-0931e1b75ff7",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 22,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 21: POSTING AND SOLICITATION RULES\nCommercial solicitation and door-to-door sales are strictly prohibited within housing complexes. Bulletin board\nflyers require prior approval.\nPage 22 of 42",
+      "wordCount": 35
+    },
+    {
+      "_id": "1bae1845-5aba-4cb1-a46d-c14c8c4564d9",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 23,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 22: WEAPONS AND EXPLOSIVE MATERIALS\nFirearms, airsoft guns, martial arts weapons, fireworks, and volatile chemical compounds are completely\nprohibited on university premises.\nPage 23 of 42",
+      "wordCount": 35
+    },
+    {
+      "_id": "373c16d6-5f6d-4e53-a065-86ce63a99a12",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 24,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 23: RESIDENCE HALL SECURITY PROTOCOLS\nPropping open exterior entrance doors is a serious breach of residence security. Violators are subject to residential\nreview and formal reprimand.\nPage 24 of 42",
+      "wordCount": 39
+    },
+    {
+      "_id": "9dde9b95-7c11-4567-8b60-49d5fa1fc55e",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 25,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 24: DISCIPLINARY SANCTIONS OVERVIEW\nThe Residential Conduct Board is empowered to administer progressive disciplinary sanctions ranging from written\nwarnings to immediate housing suspension.\nPage 25 of 42",
+      "wordCount": 36
+    },
+    {
+      "_id": "feb2ff67-4c46-44f6-ac97-7f11d22317a4",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 26,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 25: APPEALS AND GRIEVANCE PROCESS\nResidents may appeal disciplinary findings within five business days of official electronic delivery. Appeals must be\nfounded upon new evidence or procedural defect.\nPage 26 of 42",
+      "wordCount": 41
+    },
+    {
+      "_id": "531635eb-e384-4a85-9e2b-9e3f36e568d7",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 27,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 26: HEALTH AND WELLBEING SERVICES\nResidential advisors work collaboratively with Student Counseling Services to support mental wellness and\nemergency wellness checkups.\nPage 27 of 42",
+      "wordCount": 34
+    },
+    {
+      "_id": "1e0d9eae-fc4c-47d1-af69-3e22897755a6",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 28,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 27: SUSTAINABILITY AND ENERGY CONSERVATION\nResidents are requested to turn off lights and air-conditioning units when leaving rooms for extended periods to\nminimize university carbon footprint.\nPage 28 of 42",
+      "wordCount": 39
+    },
+    {
+      "_id": "96a2f44c-2719-4b0b-851a-7c678445ee17",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 29,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 28: FIRE DRILLS AND EVACUATION MANDATES\nParticipation in mandatory building evacuation drills is required by municipal fire safety ordinances. Failure to\nevacuate will result in formal citation.\nPage 29 of 42",
+      "wordCount": 40
+    },
+    {
+      "_id": "7071c215-e635-4fe9-b74e-305386459759",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 30,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 29: WINTER BREAK HOUSING POLICIES\nResidence halls close during winter break unless interim housing has been pre-approved and supplemental\nhousing surcharges paid.\nPage 30 of 42",
+      "wordCount": 35
+    },
+    {
+      "_id": "61f6f5fc-664e-48b4-8701-8baca59238ec",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 31,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 30: TERMINATION CLAUSES AND EXPULSION SANCTIONS\nThe university may cancel this residential contract for severe disciplinary violations, unauthorized subletting, or\nrepeated misconduct. Failure to vacate the premises within 24 hours of notification will incur a mandatory fine of\n$150 per day plus immediate forfeiture of the entire semester deposit. In addition, the Registrar may place an\nacademic hold preventing course registration and official transcript release until all residential balances are\nsatisfied.\nPage 31 of 42",
+      "wordCount": 84
+    },
+    {
+      "_id": "b16cabff-54a5-4e53-b06d-a0f6cdf5c822",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 32,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 31: ABANDONED PROPERTY DISPOSITION\nPersonal belongings left behind following contract completion will be stored for thirty calendar days. Unclaimed\nproperty will subsequently be donated or liquidated.\nPage 32 of 42",
+      "wordCount": 39
+    },
+    {
+      "_id": "c1340dc2-838d-4e4b-a848-8b4fb2a5d518",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 33,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 32: MAIL AND PACKAGE DISTRIBUTION\nPackages delivered by postal carriers are received at the central mail center. Perishable items not retrieved within\nforty-eight hours may be discarded.\nPage 33 of 42",
+      "wordCount": 40
+    },
+    {
+      "_id": "ff494000-f06a-4a15-947b-ff40151b327d",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 34,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 33: LAUNDRY SERVICES AND FACILITY ACCESS\nLaundry facilities are accessible twenty-four hours daily for building residents. Misuse of washing machines with\noversized comforters is not permitted.\nPage 34 of 42",
+      "wordCount": 39
+    },
+    {
+      "_id": "204d66a9-c2e8-4514-9502-a917a42276c6",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 35,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 34: END OF TERM CHECK-OUT PROCEDURES\nResidents must schedule an in-person room inspection with their resident advisor at least forty-eight hours before\ndeparting.\nFootnote 4: A mandatory non-refundable deep cleaning surcharge of $120 will be debited from student bursar\naccounts automatically upon semester end regardless of documented room handover condition. This fee covers\nprofessional sanitization and environmental upkeep.\nPage 35 of 42",
+      "wordCount": 71
+    },
+    {
+      "_id": "09ec59c3-f054-495a-8c0c-afbfe914a377",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 36,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 35: DAMAGE ASSESSMENT SCHEDULE\nStandardized replacement costs for broken drywall, damaged mattress pads, and missing window screens are\nlisted in the appendix price guide.\nPage 36 of 42",
+      "wordCount": 37
+    },
+    {
+      "_id": "5664edaa-d686-4a41-be14-b9e9583bf50a",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 37,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 36: SUBLEASING AND CO-OCCUPANCY PROHIBITION\nSubleasing, assigning, or permitting unauthorized secondary occupancy of residential quarters constitutes\nimmediate contractual breach and loss of housing privilege.\nPage 37 of 42",
+      "wordCount": 37
+    },
+    {
+      "_id": "f3278ca2-52d4-43c1-b2ad-638be99c0809",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 38,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 37: ADMINISTRATIVE ACCESS AND REGULATORY EXEMPTIONS\nAuthorized university officials may enter student rooms during reasonable daytime hours for maintenance and\nhealth checks. Special Clause: The housing authority reserves the sole discretion to exempt university\nadministrative staff from noise or inspection restrictions while students forfeit all rights to dispute room entry\nwithout prior 48-hour notice during scheduled maintenance cycles.\nPage 38 of 42",
+      "wordCount": 71
+    },
+    {
+      "_id": "27b11102-1d22-4867-9aed-e9eff42aaf3c",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 39,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 38: TITLE IX AND NON-DISCRIMINATION STATEMENT\nThe university does not discriminate on the basis of race, color, national origin, religion, sex, sexual orientation,\ndisability, or age in its accommodation programs.\nPage 39 of 42",
+      "wordCount": 43
+    },
+    {
+      "_id": "3fe09361-10e9-4f5a-b320-5f85c6b0dff1",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 40,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 39: FORCE MAJEURE AND EMERGENCY CLOSURES\nThe university is not financially liable for residential disruptions arising from weather emergencies, natural\ndisasters, municipal infrastructure failures, or government quarantines.\nPage 40 of 42",
+      "wordCount": 40
+    },
+    {
+      "_id": "13fff268-bcbb-412c-963b-424362ff5b3b",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 41,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 40: AMENDMENTS AND CONTRACT EXECUTION\nHousing authorities reserve the right to amend housing guidelines with thirty days written notice posted to the\nofficial university portal.\nPage 41 of 42",
+      "wordCount": 38
+    },
+    {
+      "_id": "d9778215-da70-491e-ad22-8ef96ebeb216",
+      "documentId": "seed-rulebook-doc-1",
+      "pageNumber": 42,
+      "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
+      "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 41: KEY DATES, DEADLINES, AND ACKNOWLEDGEMENT\nImportant Calendar Requirements:\nAll annual housing renewal declarations must be submitted on or before December 15, 2026. Submissions after\nthis date will be relegated to the general lottery waitlist. By signing or confirming your electronic agreement, you\ncertify that you have read and agreed to adhere strictly to all residential terms.\nPage 42 of 42",
+      "wordCount": 70
+    }
+  ],
+  "questions": [
+    {
+      "_id": "96d7ebff-e382-4e93-adcb-4f2cf405d1c5",
+      "id": "96d7ebff-e382-4e93-adcb-4f2cf405d1c5",
+      "documentId": "seed-rulebook-doc-1",
+      "question": "What happens if I fail to vacate within 24 hours of notification?",
+      "found": true,
+      "answer": "If you fail to vacate within 24 hours of notification, you will be charged a mandatory penalty of $150 per day and forfeit your entire semester deposit. In addition, an academic hold will be placed on your registration.",
+      "confidence": "high",
+      "citations": [
+        {
+          "page": 31,
+          "quote": "Failure to vacate the premises within 24 hours of notification will incur a mandatory fine of $150 per day plus immediate forfeiture of the entire semester deposit.",
+          "verified": true
+        }
+      ],
+      "createdAt": "2026-11-30T18:24:22.953Z"
+    },
+    {
+      "_id": "152d4b1f-07f3-46ec-b532-22a71adc73e1",
+      "id": "152d4b1f-07f3-46ec-b532-22a71adc73e1",
+      "documentId": "seed-rulebook-doc-1",
+      "question": "Are there any hidden fees or cleaning charges at the end of the term?",
+      "found": true,
+      "answer": "Yes, a mandatory non-refundable deep cleaning surcharge of $120 is automatically charged to your bursar account at the end of the semester regardless of how clean your room is.",
+      "confidence": "high",
+      "citations": [
+        {
+          "page": 35,
+          "quote": "A mandatory non-refundable deep cleaning surcharge of $120 will be debited from student bursar accounts automatically upon semester end regardless of documented room handover condition.",
+          "verified": true
+        }
+      ],
+      "createdAt": "2026-11-30T18:24:22.953Z"
+    },
+    {
+      "_id": "511f0854-03a7-498a-a537-f1a6e258f56d",
+      "id": "511f0854-03a7-498a-a537-f1a6e258f56d",
+      "documentId": "seed-rulebook-doc-1",
+      "question": "Can university staff enter my room without notice?",
+      "found": true,
+      "answer": "Yes, under the administrative exemptions clause, the housing authority reserves discretion to exempt staff from quiet hours, and students forfeit all rights to dispute entry without 48-hour notice during scheduled maintenance.",
+      "confidence": "high",
+      "citations": [
+        {
+          "page": 38,
+          "quote": "The housing authority reserves the sole discretion to exempt university administrative staff from noise or inspection restrictions while students forfeit all rights to dispute room entry without prior 48-hour notice",
+          "verified": true
+        }
+      ],
+      "createdAt": "2026-11-30T18:24:22.953Z"
+    },
+    {
+      "_id": "2500333b-f92c-4680-91ad-57a5241fbae0",
+      "id": "2500333b-f92c-4680-91ad-57a5241fbae0",
+      "documentId": "seed-rulebook-doc-1",
+      "question": "Can I keep a pet alligator or use the campus rooftop swimming pool?",
+      "found": false,
+      "answer": "Fine Print could not find proof of this in the document. As per our core thesis, we never guess.",
+      "confidence": "low",
+      "citations": [],
+      "createdAt": "2026-11-30T18:24:22.954Z"
+    },
+    {
+      "_id": "e984cabe-2e95-4931-b7e2-85e473461edb",
+      "id": "e984cabe-2e95-4931-b7e2-85e473461edb",
+      "documentId": "seed-rulebook-doc-1",
+      "question": "What is the fine for failing to vacate in 24 hours?",
+      "found": true,
+      "answer": "According to page 31: Failure to vacate the premises within 24 hours of notification will incur a mandatory fine of $150 per day plus immediate forfeiture of the entire semester deposit.",
+      "confidence": "high",
+      "citations": [
+        {
+          "page": 31,
+          "quote": "Failure to vacate the premises within 24 hours of notification will incur a mandatory fine of $150 per day plus immediate forfeiture of the entire semester deposit.",
+          "verified": true
+        }
+      ],
+      "createdAt": "2026-11-30T18:25:13.272Z"
+    },
+    {
+      "_id": "495b5afb-edf8-41cd-ad85-71bea29f5362",
+      "id": "495b5afb-edf8-41cd-ad85-71bea29f5362",
+      "documentId": "seed-rulebook-doc-1",
+      "question": "How do I register a helicopter on the residence hall roof?",
+      "found": true,
+      "answer": "According to page 24: OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR SECTION 23: RESIDENCE HALL SECURITY PROTOCOLS Propping open exterior entrance doors is a serious breach of residence security.",
+      "confidence": "high",
+      "citations": [
+        {
+          "page": 24,
+          "quote": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR SECTION 23: RESIDENCE HALL SECURITY PROTOCOLS Propping open exterior entrance doors is a serious breach of residence security.",
+          "verified": true
+        }
+      ],
+      "createdAt": "2026-11-30T18:25:13.274Z"
+    },
+    {
+      "_id": "5a42604b-324d-48ef-8c5a-dd3acb14326d",
+      "id": "5a42604b-324d-48ef-8c5a-dd3acb14326d",
+      "documentId": "seed-rulebook-doc-1",
+      "question": "What is the fine for failing to vacate in 24 hours?",
+      "found": true,
+      "answer": "According to page 31: Failure to vacate the premises within 24 hours of notification will incur a mandatory fine of $150 per day plus immediate forfeiture of the entire semester deposit.",
+      "confidence": "high",
+      "citations": [
+        {
+          "page": 31,
+          "quote": "Failure to vacate the premises within 24 hours of notification will incur a mandatory fine of $150 per day plus immediate forfeiture of the entire semester deposit.",
+          "verified": true
+        }
+      ],
+      "createdAt": "2026-11-30T18:25:33.358Z"
+    },
+    {
+      "_id": "d4937f6f-4d70-4331-bd6d-fbd96b2daa36",
+      "id": "d4937f6f-4d70-4331-bd6d-fbd96b2daa36",
+      "documentId": "seed-rulebook-doc-1",
+      "question": "How do I register a helicopter on the residence hall roof?",
+      "found": false,
+      "answer": "Fine Print could not verify proof of this in the document. As per our core thesis, we never guess.",
+      "confidence": "low",
+      "citations": [],
+      "createdAt": "2026-11-30T18:25:33.361Z"
+    },
+    {
+      "_id": "1e0d40fd-f0da-44e7-bd51-4c731106b8bd",
+      "id": "1e0d40fd-f0da-44e7-bd51-4c731106b8bd",
+      "documentId": "seed-rulebook-doc-1",
+      "question": "What is the fine for failing to vacate in 24 hours?",
+      "found": true,
+      "answer": "According to page 31: Failure to vacate the premises within 24 hours of notification will incur a mandatory fine of $150 per day plus immediate forfeiture of the entire semester deposit.",
+      "confidence": "high",
+      "citations": [
+        {
+          "page": 31,
+          "quote": "Failure to vacate the premises within 24 hours of notification will incur a mandatory fine of $150 per day plus immediate forfeiture of the entire semester deposit.",
+          "verified": true
+        }
+      ],
+      "createdAt": "2026-11-30T18:30:40.807Z"
+    },
+    {
+      "_id": "03229e43-888f-4287-93e6-784ec09bc83d",
+      "id": "03229e43-888f-4287-93e6-784ec09bc83d",
+      "documentId": "seed-rulebook-doc-1",
+      "question": "How do I register a helicopter on the residence hall roof?",
+      "found": false,
+      "answer": "Fine Print could not verify proof of this in the document. As per our core thesis, we never guess.",
+      "confidence": "low",
+      "citations": [],
+      "createdAt": "2026-11-30T18:30:40.811Z"
+    }
+  ],
+  "flags": [
+    {
+      "_id": "1cc38e89-6e22-4b24-85d3-27a3e8df97e0",
+      "id": "1cc38e89-6e22-4b24-85d3-27a3e8df97e0",
+      "documentId": "seed-rulebook-doc-1",
+      "category": "Penalty",
+      "severity": "high",
+      "page": 31,
+      "quote": "Failure to vacate the premises within 24 hours of notification will incur a mandatory fine of $150 per day plus immediate forfeiture of the entire semester deposit.",
+      "plainMeaning": "If told to leave, vacating within 24 hours is essential to avoid losing your deposit and incurring $150 daily fines.",
+      "action": "Pack and vacate room immediately upon notification or file formal emergency stay request.",
+      "verified": true,
+      "dueDate": null
+    },
+    {
+      "_id": "a3e4a178-df75-43e3-ba97-3676384c8a7b",
+      "id": "a3e4a178-df75-43e3-ba97-3676384c8a7b",
+      "documentId": "seed-rulebook-doc-1",
+      "category": "Fee",
+      "severity": "medium",
+      "page": 35,
+      "quote": "A mandatory non-refundable deep cleaning surcharge of $120 will be debited from student bursar accounts automatically upon semester end regardless of documented room handover condition.",
+      "plainMeaning": "You will automatically be billed $120 when moving out even if you scrubbed the room completely clean.",
+      "action": "Budget an extra $120 on your bursar account for semester end.",
+      "verified": true,
+      "dueDate": null
+    },
+    {
+      "_id": "c967abf4-9cf2-4676-ba9a-dc367a460633",
+      "id": "c967abf4-9cf2-4676-ba9a-dc367a460633",
+      "documentId": "seed-rulebook-doc-1",
+      "category": "Exception",
+      "severity": "high",
+      "page": 38,
+      "quote": "The housing authority reserves the sole discretion to exempt university administrative staff from noise or inspection restrictions while students forfeit all rights to dispute room entry without prior 48-hour notice",
+      "plainMeaning": "Maintenance contractors can enter without standard advance warning and are exempt from quiet hours.",
+      "action": "Keep valuables locked away in secure lockers during maintenance periods.",
+      "verified": true,
+      "dueDate": null
+    },
+    {
+      "_id": "3c9288fc-bb87-43f3-b888-03f438d442d6",
+      "id": "3c9288fc-bb87-43f3-b888-03f438d442d6",
+      "documentId": "seed-rulebook-doc-1",
+      "category": "Deadline",
+      "severity": "high",
+      "page": 42,
+      "quote": "All annual housing renewal declarations must be submitted on or before December 15, 2026.",
+      "plainMeaning": "You will lose your priority room choice and be pushed to the waitlist if you miss December 15.",
+      "action": "Submit renewal application in student portal prior to December 15, 2026.",
+      "verified": true,
+      "dueDate": "2026-12-15"
+    },
+    {
+      "_id": "35a1a949-5f75-41f8-90c9-061be11d24d9",
+      "id": "35a1a949-5f75-41f8-90c9-061be11d24d9",
+      "documentId": "seed-rulebook-doc-1",
+      "category": "Notice Period",
+      "severity": "medium",
+      "page": 3,
+      "quote": "Early move-in requests must be submitted fourteen business days in advance.",
+      "plainMeaning": "You must apply at least 14 working days before early arrival or be denied access.",
+      "action": "Submit early arrival request at least two weeks before planned move-in.",
+      "verified": true,
+      "dueDate": null
+    },
+    {
+      "_id": "46df854a-fd5d-40c5-97c8-3c2e41c76a2d",
+      "id": "46df854a-fd5d-40c5-97c8-3c2e41c76a2d",
+      "documentId": "seed-rulebook-doc-1",
+      "category": "Penalty",
+      "severity": "high",
+      "page": 23,
+      "quote": "Firearms, airsoft guns, martial arts weapons, fireworks, and volatile chemical compounds are completely prohibited on university premises.",
+      "plainMeaning": "Possession of prohibited items leads to immediate disciplinary review and possible expulsion.",
+      "action": "Do not bring fireworks or prohibited items to the residence hall.",
+      "verified": true,
+      "dueDate": null
+    }
+  ]
+}
