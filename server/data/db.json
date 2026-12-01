@@ -7,8 +7,8 @@
       "filename": "university_housing_handbook.pdf",
       "pageCount": 42,
       "status": "ready",
-      "fileHash": "b5056abff5bc590b6dc93897199da762591a6eccab3126f926ed5d1c7b1e7e87",
-      "createdAt": "2026-11-30T18:24:22.951Z",
+      "fileHash": "3c84716a9b9de526f7b8fe85e46ceeb0947a99212c813180e08a607792ebcf27",
+      "createdAt": "2026-12-01T17:08:30.881Z",
       "scanStatus": "completed",
       "suggestedQuestions": [
         "What happens if I fail to vacate within 24 hours?",
@@ -21,7 +21,7 @@
   ],
   "pages": [
     {
-      "_id": "5a3e3efc-bdc6-47bb-946b-25b0c652bb4a",
+      "_id": "a1d80607-0626-4d16-890a-dba05e70ff13",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 1,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -29,7 +29,7 @@
       "wordCount": 41
     },
     {
-      "_id": "4d0b5396-bd41-41cb-a52f-ae95e69389ea",
+      "_id": "82106b4a-5de4-4705-87a5-9c8cdeea84f9",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 2,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -37,7 +37,7 @@
       "wordCount": 43
     },
     {
-      "_id": "b15b0f00-f575-4de7-8330-712f33105489",
+      "_id": "74c32266-b546-47cc-8542-37e80c9b88df",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 3,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -45,7 +45,7 @@
       "wordCount": 38
     },
     {
-      "_id": "994a8ff3-afd8-4c8c-a05c-a3dcc12f503c",
+      "_id": "db3e490a-707c-45ae-b67e-b9d8a91c0858",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 4,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -53,7 +53,7 @@
       "wordCount": 37
     },
     {
-      "_id": "0d6367da-9974-4fd9-bfe3-5b779e36eb97",
+      "_id": "1c9fcad2-4d9a-49c6-b451-9d1de8de71c6",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 5,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -61,7 +61,7 @@
       "wordCount": 40
     },
     {
-      "_id": "4db89939-18c0-47fd-97bd-d0b084c83c2c",
+      "_id": "9d50ca29-0cb0-4b88-bef1-55a73f31894f",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 6,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -69,7 +69,7 @@
       "wordCount": 42
     },
     {
-      "_id": "a7a7497d-dcd6-40bb-b3d1-c6999164c71e",
+      "_id": "2f871089-92ee-4690-997f-8c340f882b7f",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 7,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -77,7 +77,7 @@
       "wordCount": 47
     },
     {
-      "_id": "9acd5c34-ecc8-4d4a-9ec6-f8901cf88f21",
+      "_id": "0ab7cbb8-96df-44e8-887e-69edb0f6782e",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 8,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -85,7 +85,7 @@
       "wordCount": 47
     },
     {
-      "_id": "9abdf7e2-61de-4592-83d7-f7d5bf831e72",
+      "_id": "cf271dd9-458a-4c6d-a00d-e009c4a9da13",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 9,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -93,7 +93,7 @@
       "wordCount": 40
     },
     {
-      "_id": "c667ff7e-7768-464b-a2a2-26025eb130ab",
+      "_id": "df1d573d-8f26-4fab-912e-86368bf0fb8c",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 10,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -101,7 +101,7 @@
       "wordCount": 37
     },
     {
-      "_id": "d1363b81-16ce-4230-9458-a884f30f1f93",
+      "_id": "82a4959c-803f-44d8-834b-c903dd0203b9",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 11,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -109,7 +109,7 @@
       "wordCount": 39
     },
     {
-      "_id": "1c9fdc1c-acbc-4fdc-9852-c5ab404a0dbd",
+      "_id": "30334311-7055-49cc-b51a-27ef247f61ff",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 12,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -117,7 +117,7 @@
       "wordCount": 39
     },
     {
-      "_id": "30f216aa-5e34-47b5-a46d-2d25e77dfc08",
+      "_id": "6fbff3f2-a266-46b4-9f39-f2790c0d109b",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 13,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -125,7 +125,7 @@
       "wordCount": 35
     },
     {
-      "_id": "15b4318c-0a8b-4f57-b494-3d71075367a4",
+      "_id": "382e8be6-7551-445a-8e2e-b02508745db5",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 14,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -133,7 +133,7 @@
       "wordCount": 37
     },
     {
-      "_id": "8df56fcc-5aaa-4259-9e46-f5d7566e9b12",
+      "_id": "f311019f-81a4-444d-862e-030bc3e55529",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 15,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -141,7 +141,7 @@
       "wordCount": 37
     },
     {
-      "_id": "eca14ff6-eedf-4e51-8ee6-17a761d4fb5b",
+      "_id": "61bbdb37-583a-417d-a70b-dd0f990a7313",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 16,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -149,7 +149,7 @@
       "wordCount": 40
     },
     {
-      "_id": "15661688-3ee5-4b95-ab6a-c0685d6f0f8c",
+      "_id": "7384688c-61b0-4da1-8c83-856ec79a7c33",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 17,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -157,7 +157,7 @@
       "wordCount": 38
     },
     {
-      "_id": "81758be6-a241-45e9-8559-c2c4303bb7c6",
+      "_id": "1fc928dc-52ca-4685-a589-82c2623a14d6",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 18,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -165,7 +165,7 @@
       "wordCount": 39
     },
     {
-      "_id": "5102a2d8-7b9c-435b-893a-abf269a5b70c",
+      "_id": "f5f078cf-695a-4567-9ada-7e027123abc4",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 19,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -173,7 +173,7 @@
       "wordCount": 37
     },
     {
-      "_id": "ecd19d14-b393-4284-ac76-f9bfb1eaccf0",
+      "_id": "0d125d13-4e1e-4b0a-8a61-a52c51440dc0",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 20,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -181,7 +181,7 @@
       "wordCount": 36
     },
     {
-      "_id": "5250be36-86a1-4cda-950c-71260358fbc8",
+      "_id": "efd37643-cdb5-48ae-b7e2-1ab3221f2643",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 21,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -189,7 +189,7 @@
       "wordCount": 35
     },
     {
-      "_id": "91238798-d165-4d39-9eb3-0931e1b75ff7",
+      "_id": "a7856d74-37d3-44d1-8629-8c1be112ecf1",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 22,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -197,7 +197,7 @@
       "wordCount": 35
     },
     {
-      "_id": "1bae1845-5aba-4cb1-a46d-c14c8c4564d9",
+      "_id": "875121dc-a9e4-4370-ba42-96e2fa652bb8",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 23,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -205,7 +205,7 @@
       "wordCount": 35
     },
     {
-      "_id": "373c16d6-5f6d-4e53-a065-86ce63a99a12",
+      "_id": "72ff1ad4-0fef-4de0-a8c6-c1723ef46d8a",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 24,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -213,7 +213,7 @@
       "wordCount": 39
     },
     {
-      "_id": "9dde9b95-7c11-4567-8b60-49d5fa1fc55e",
+      "_id": "8d6aaefd-9134-4dfe-93c7-e8f5cab421a6",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 25,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -221,7 +221,7 @@
       "wordCount": 36
     },
     {
-      "_id": "feb2ff67-4c46-44f6-ac97-7f11d22317a4",
+      "_id": "4770b2c2-e60f-44aa-ac0c-70d2353297cf",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 26,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -229,7 +229,7 @@
       "wordCount": 41
     },
     {
-      "_id": "531635eb-e384-4a85-9e2b-9e3f36e568d7",
+      "_id": "b00583c5-5351-4b92-b56f-0392a5d34364",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 27,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -237,7 +237,7 @@
       "wordCount": 34
     },
     {
-      "_id": "1e0d9eae-fc4c-47d1-af69-3e22897755a6",
+      "_id": "1e3de328-6fb2-42e4-9e7f-88f8dfc45ff6",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 28,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -245,7 +245,7 @@
       "wordCount": 39
     },
     {
-      "_id": "96a2f44c-2719-4b0b-851a-7c678445ee17",
+      "_id": "776a4578-6275-4c7f-8ecc-167ab8f25959",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 29,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -253,7 +253,7 @@
       "wordCount": 40
     },
     {
-      "_id": "7071c215-e635-4fe9-b74e-305386459759",
+      "_id": "2ee36b4f-6924-4fcf-a343-0295731325e9",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 30,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -261,7 +261,7 @@
       "wordCount": 35
     },
     {
-      "_id": "61f6f5fc-664e-48b4-8701-8baca59238ec",
+      "_id": "5f10b2b3-71f8-461b-9aff-63a0f156a296",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 31,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -269,7 +269,7 @@
       "wordCount": 84
     },
     {
-      "_id": "b16cabff-54a5-4e53-b06d-a0f6cdf5c822",
+      "_id": "d3a83dfa-10b9-4463-8863-4ec5f472c616",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 32,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -277,7 +277,7 @@
       "wordCount": 39
     },
     {
-      "_id": "c1340dc2-838d-4e4b-a848-8b4fb2a5d518",
+      "_id": "ab39341f-c185-4ec4-80b9-f1fb34d8d7b1",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 33,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -285,7 +285,7 @@
       "wordCount": 40
     },
     {
-      "_id": "ff494000-f06a-4a15-947b-ff40151b327d",
+      "_id": "9f155a28-4e22-4571-a1f6-867ec5a06a2a",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 34,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -293,7 +293,7 @@
       "wordCount": 39
     },
     {
-      "_id": "204d66a9-c2e8-4514-9502-a917a42276c6",
+      "_id": "c1813bc4-81e1-49ff-bdae-76e867e04e03",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 35,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -301,7 +301,7 @@
       "wordCount": 71
     },
     {
-      "_id": "09ec59c3-f054-495a-8c0c-afbfe914a377",
+      "_id": "521b213f-d69f-430f-bf32-fca195d7b29b",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 36,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -309,7 +309,7 @@
       "wordCount": 37
     },
     {
-      "_id": "5664edaa-d686-4a41-be14-b9e9583bf50a",
+      "_id": "012dd262-8a1a-438a-a98c-e522b412c45f",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 37,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -317,7 +317,7 @@
       "wordCount": 37
     },
     {
-      "_id": "f3278ca2-52d4-43c1-b2ad-638be99c0809",
+      "_id": "6c648853-801d-4dbb-b365-e68abd506036",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 38,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -325,7 +325,7 @@
       "wordCount": 71
     },
     {
-      "_id": "27b11102-1d22-4867-9aed-e9eff42aaf3c",
+      "_id": "c7a9ea58-e1c0-4cd4-b435-36f21728c394",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 39,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -333,7 +333,7 @@
       "wordCount": 43
     },
     {
-      "_id": "3fe09361-10e9-4f5a-b320-5f85c6b0dff1",
+      "_id": "67ed20a8-0ea6-4832-b5e3-89067ecbd0a8",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 40,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -341,7 +341,7 @@
       "wordCount": 40
     },
     {
-      "_id": "13fff268-bcbb-412c-963b-424362ff5b3b",
+      "_id": "37374137-6f48-4c62-a8e7-bc4e1838a84d",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 41,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -349,7 +349,7 @@
       "wordCount": 38
     },
     {
-      "_id": "d9778215-da70-491e-ad22-8ef96ebeb216",
+      "_id": "4af0310a-1132-4cb6-b3da-41170563aadd",
       "documentId": "seed-rulebook-doc-1",
       "pageNumber": 42,
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
@@ -359,8 +359,8 @@
   ],
   "questions": [
     {
-      "_id": "96d7ebff-e382-4e93-adcb-4f2cf405d1c5",
-      "id": "96d7ebff-e382-4e93-adcb-4f2cf405d1c5",
+      "_id": "0859e90b-e492-4147-91a1-0c5ca5e6deba",
+      "id": "0859e90b-e492-4147-91a1-0c5ca5e6deba",
       "documentId": "seed-rulebook-doc-1",
       "question": "What happens if I fail to vacate within 24 hours of notification?",
       "found": true,
@@ -373,11 +373,11 @@
           "verified": true
         }
       ],
-      "createdAt": "2026-11-30T18:24:22.953Z"
+      "createdAt": "2026-12-01T17:08:30.892Z"
     },
     {
-      "_id": "152d4b1f-07f3-46ec-b532-22a71adc73e1",
-      "id": "152d4b1f-07f3-46ec-b532-22a71adc73e1",
+      "_id": "038c2fd1-8d3f-4200-9a0a-f15aeb9b1a78",
+      "id": "038c2fd1-8d3f-4200-9a0a-f15aeb9b1a78",
       "documentId": "seed-rulebook-doc-1",
       "question": "Are there any hidden fees or cleaning charges at the end of the term?",
       "found": true,
@@ -390,11 +390,11 @@
           "verified": true
         }
       ],
-      "createdAt": "2026-11-30T18:24:22.953Z"
+      "createdAt": "2026-12-01T17:08:30.895Z"
     },
     {
-      "_id": "511f0854-03a7-498a-a537-f1a6e258f56d",
-      "id": "511f0854-03a7-498a-a537-f1a6e258f56d",
+      "_id": "c949a363-b606-413f-bbf2-4471a4186198",
+      "id": "c949a363-b606-413f-bbf2-4471a4186198",
       "documentId": "seed-rulebook-doc-1",
       "question": "Can university staff enter my room without notice?",
       "found": true,
@@ -407,22 +407,22 @@
           "verified": true
         }
       ],
-      "createdAt": "2026-11-30T18:24:22.953Z"
+      "createdAt": "2026-12-01T17:08:30.896Z"
     },
     {
-      "_id": "2500333b-f92c-4680-91ad-57a5241fbae0",
-      "id": "2500333b-f92c-4680-91ad-57a5241fbae0",
+      "_id": "2a822789-cd4d-4af5-b6b6-f1a7540aeabc",
+      "id": "2a822789-cd4d-4af5-b6b6-f1a7540aeabc",
       "documentId": "seed-rulebook-doc-1",
       "question": "Can I keep a pet alligator or use the campus rooftop swimming pool?",
       "found": false,
       "answer": "Fine Print could not find proof of this in the document. As per our core thesis, we never guess.",
       "confidence": "low",
       "citations": [],
-      "createdAt": "2026-11-30T18:24:22.954Z"
+      "createdAt": "2026-12-01T17:08:30.897Z"
     },
     {
-      "_id": "e984cabe-2e95-4931-b7e2-85e473461edb",
-      "id": "e984cabe-2e95-4931-b7e2-85e473461edb",
+      "_id": "cb1655e6-ac37-4108-8914-b565c22d6551",
+      "id": "cb1655e6-ac37-4108-8914-b565c22d6551",
       "documentId": "seed-rulebook-doc-1",
       "question": "What is the fine for failing to vacate in 24 hours?",
       "found": true,
@@ -435,86 +435,24 @@
           "verified": true
         }
       ],
-      "createdAt": "2026-11-30T18:25:13.272Z"
+      "createdAt": "2026-12-01T17:08:47.256Z"
     },
     {
-      "_id": "495b5afb-edf8-41cd-ad85-71bea29f5362",
-      "id": "495b5afb-edf8-41cd-ad85-71bea29f5362",
-      "documentId": "seed-rulebook-doc-1",
-      "question": "How do I register a helicopter on the residence hall roof?",
-      "found": true,
-      "answer": "According to page 24: OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR SECTION 23: RESIDENCE HALL SECURITY PROTOCOLS Propping open exterior entrance doors is a serious breach of residence security.",
-      "confidence": "high",
-      "citations": [
-        {
-          "page": 24,
-          "quote": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR SECTION 23: RESIDENCE HALL SECURITY PROTOCOLS Propping open exterior entrance doors is a serious breach of residence security.",
-          "verified": true
-        }
-      ],
-      "createdAt": "2026-11-30T18:25:13.274Z"
-    },
-    {
-      "_id": "5a42604b-324d-48ef-8c5a-dd3acb14326d",
-      "id": "5a42604b-324d-48ef-8c5a-dd3acb14326d",
-      "documentId": "seed-rulebook-doc-1",
-      "question": "What is the fine for failing to vacate in 24 hours?",
-      "found": true,
-      "answer": "According to page 31: Failure to vacate the premises within 24 hours of notification will incur a mandatory fine of $150 per day plus immediate forfeiture of the entire semester deposit.",
-      "confidence": "high",
-      "citations": [
-        {
-          "page": 31,
-          "quote": "Failure to vacate the premises within 24 hours of notification will incur a mandatory fine of $150 per day plus immediate forfeiture of the entire semester deposit.",
-          "verified": true
-        }
-      ],
-      "createdAt": "2026-11-30T18:25:33.358Z"
-    },
-    {
-      "_id": "d4937f6f-4d70-4331-bd6d-fbd96b2daa36",
-      "id": "d4937f6f-4d70-4331-bd6d-fbd96b2daa36",
+      "_id": "ef0849b2-cfcd-47a3-91d4-0fa2fa75c6ba",
+      "id": "ef0849b2-cfcd-47a3-91d4-0fa2fa75c6ba",
       "documentId": "seed-rulebook-doc-1",
       "question": "How do I register a helicopter on the residence hall roof?",
       "found": false,
       "answer": "Fine Print could not verify proof of this in the document. As per our core thesis, we never guess.",
       "confidence": "low",
       "citations": [],
-      "createdAt": "2026-11-30T18:25:33.361Z"
-    },
-    {
-      "_id": "1e0d40fd-f0da-44e7-bd51-4c731106b8bd",
-      "id": "1e0d40fd-f0da-44e7-bd51-4c731106b8bd",
-      "documentId": "seed-rulebook-doc-1",
-      "question": "What is the fine for failing to vacate in 24 hours?",
-      "found": true,
-      "answer": "According to page 31: Failure to vacate the premises within 24 hours of notification will incur a mandatory fine of $150 per day plus immediate forfeiture of the entire semester deposit.",
-      "confidence": "high",
-      "citations": [
-        {
-          "page": 31,
-          "quote": "Failure to vacate the premises within 24 hours of notification will incur a mandatory fine of $150 per day plus immediate forfeiture of the entire semester deposit.",
-          "verified": true
-        }
-      ],
-      "createdAt": "2026-11-30T18:30:40.807Z"
-    },
-    {
-      "_id": "03229e43-888f-4287-93e6-784ec09bc83d",
-      "id": "03229e43-888f-4287-93e6-784ec09bc83d",
-      "documentId": "seed-rulebook-doc-1",
-      "question": "How do I register a helicopter on the residence hall roof?",
-      "found": false,
-      "answer": "Fine Print could not verify proof of this in the document. As per our core thesis, we never guess.",
-      "confidence": "low",
-      "citations": [],
-      "createdAt": "2026-11-30T18:30:40.811Z"
+      "createdAt": "2026-12-01T17:08:47.260Z"
     }
   ],
   "flags": [
     {
-      "_id": "1cc38e89-6e22-4b24-85d3-27a3e8df97e0",
-      "id": "1cc38e89-6e22-4b24-85d3-27a3e8df97e0",
+      "_id": "bb3897af-83c6-4a80-9888-91e5dcb4af8f",
+      "id": "bb3897af-83c6-4a80-9888-91e5dcb4af8f",
       "documentId": "seed-rulebook-doc-1",
       "category": "Penalty",
       "severity": "high",
@@ -526,8 +464,8 @@
       "dueDate": null
     },
     {
-      "_id": "a3e4a178-df75-43e3-ba97-3676384c8a7b",
-      "id": "a3e4a178-df75-43e3-ba97-3676384c8a7b",
+      "_id": "abf37ba3-d624-4d1e-b0c8-a7e8dde27208",
+      "id": "abf37ba3-d624-4d1e-b0c8-a7e8dde27208",
       "documentId": "seed-rulebook-doc-1",
       "category": "Fee",
       "severity": "medium",
@@ -539,8 +477,8 @@
       "dueDate": null
     },
     {
-      "_id": "c967abf4-9cf2-4676-ba9a-dc367a460633",
-      "id": "c967abf4-9cf2-4676-ba9a-dc367a460633",
+      "_id": "19b29976-8d38-4e82-adc0-956bab075e6e",
+      "id": "19b29976-8d38-4e82-adc0-956bab075e6e",
       "documentId": "seed-rulebook-doc-1",
       "category": "Exception",
       "severity": "high",
@@ -552,8 +490,8 @@
       "dueDate": null
     },
     {
-      "_id": "3c9288fc-bb87-43f3-b888-03f438d442d6",
-      "id": "3c9288fc-bb87-43f3-b888-03f438d442d6",
+      "_id": "d9df0436-5666-47c6-bdc5-befb4f3e34fa",
+      "id": "d9df0436-5666-47c6-bdc5-befb4f3e34fa",
       "documentId": "seed-rulebook-doc-1",
       "category": "Deadline",
       "severity": "high",
@@ -565,8 +503,8 @@
       "dueDate": "2026-12-15"
     },
     {
-      "_id": "35a1a949-5f75-41f8-90c9-061be11d24d9",
-      "id": "35a1a949-5f75-41f8-90c9-061be11d24d9",
+      "_id": "4da6c285-609a-4f84-9ee6-bfc0425f7ef3",
+      "id": "4da6c285-609a-4f84-9ee6-bfc0425f7ef3",
       "documentId": "seed-rulebook-doc-1",
       "category": "Notice Period",
       "severity": "medium",
@@ -578,8 +516,8 @@
       "dueDate": null
     },
     {
-      "_id": "46df854a-fd5d-40c5-97c8-3c2e41c76a2d",
-      "id": "46df854a-fd5d-40c5-97c8-3c2e41c76a2d",
+      "_id": "16912519-6113-49b6-a3bf-72fc9cf77761",
+      "id": "16912519-6113-49b6-a3bf-72fc9cf77761",
       "documentId": "seed-rulebook-doc-1",
       "category": "Penalty",
       "severity": "high",
