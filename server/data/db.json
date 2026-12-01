@@ -17,6 +17,23 @@
         "What is the deadline for housing renewal?",
         "What is the policy on swimming pools or pet alligators?"
       ]
+    },
+    {
+      "_id": "4830950f-b711-4920-9313-bd38522ffdc1",
+      "id": "4830950f-b711-4920-9313-bd38522ffdc1",
+      "title": "Fine Print PRD, TRD and Team Plan",
+      "filename": "1796149242592-Fine_Print_PRD__TRD_and_Team_Plan.pdf",
+      "pageCount": 11,
+      "status": "ready",
+      "fileHash": "c95c5be4ea0f6a303666eed533e7d6308d2b535668a90871c45fe3f16dcb8417",
+      "createdAt": "2026-12-01T18:20:43.573Z",
+      "scanStatus": "idle",
+      "suggestedQuestions": [
+        "What are the penalties for late fee payment?",
+        "Under what conditions can housing be terminated?",
+        "What is the notice period required before vacating?",
+        "Are security deposits refundable upon move-out?"
+      ]
     }
   ],
   "pages": [
@@ -355,6 +372,94 @@
       "heading": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR",
       "text": "OFFICIAL UNIVERSITY RESIDENCE MANUAL — 2026-2027 ACADEMIC YEAR\nSECTION 41: KEY DATES, DEADLINES, AND ACKNOWLEDGEMENT\nImportant Calendar Requirements:\nAll annual housing renewal declarations must be submitted on or before December 15, 2026. Submissions after\nthis date will be relegated to the general lottery waitlist. By signing or confirming your electronic agreement, you\ncertify that you have read and agreed to adhere strictly to all residential terms.\nPage 42 of 42",
       "wordCount": 70
+    },
+    {
+      "_id": "cf24e6ca-8be9-414f-beae-37a3ad8b129a",
+      "documentId": "4830950f-b711-4920-9313-bd38522ffdc1",
+      "pageNumber": 1,
+      "heading": "0. Winning thesis",
+      "text": "Fine Print: PRD, TRD and Team Plan\nPractice sprint Nov 30 to Dec 3, 2026 | Team: Adeel, Naimur, Prottoy, Shreya | Built from\nyour Hackathon Practice Project Plan\n0. Winning thesis\nFine Print is the document assistant that never says anything it cannot prove. Every\nanswer shows a page number and the exact quote, the quote is machine-checked against\nthe PDF, and clicking a citation jumps to the highlighted page. When the document does\nnot say, the app says 'not found' instead of guessing.\nThis single idea scores on almost every rubric line:\nRubric line (points) How Fine Print earns it\nFunctionality (20) One reliable journey: upload, ask, scan, save. Blind\nneedle test passes.\nImplementation quality (15) Clean pipeline, typed JSON contract, error shapes,\ntests, meaningful commits.\nUI/UX (15) Three screens, plain-language results, click-to-\npage citations, loading and error states.\nAI integration (15) Page-aware retrieval, checklist-driven map-reduce\nscan, structured output, quote verification.\nTeamwork (10) Contract-first split, mocked API, task board, visible\nhandoffs.\nInnovation and bonus (5) Verified citations, deadline timeline, calendar\nexport.\nRelevance (5) Directly solves the students-and-long-documents\nproblem.\nFine Print: PRD, TRD and Team Plan\nPage 1 of 11",
+      "wordCount": 191
+    },
+    {
+      "_id": "646461cd-987b-4933-af62-2cc991cc5a25",
+      "documentId": "4830950f-b711-4920-9313-bd38522ffdc1",
+      "pageNumber": 2,
+      "heading": "1.1 User and problem",
+      "text": "Part 1: PRD (one page)\n1.1 User and problem\nUser: a university student who must follow a hostel agreement, scholarship terms or\nuniversity regulations, and does not read all 40+ pages.\nProblem: deadlines, penalties, fees and exceptions are buried deep in the text. Missing\none costs money or a scholarship.\nPromise: within 60 seconds of uploading, the student knows what they must do, by when,\nand what happens if they do not, with proof from the page.\n1.2 Product principles (what makes it user friendly)\n1. Trust first. No answer without a page citation and quote. 'Not found' is a valid, honest\nanswer.\n2. Plain language. Every flag has a one-line 'what this means for you' written for a\nstudent.\n3. Never a blank screen. Progress messages while processing, friendly errors, empty\nstates with a sample question.\n4. One path. Upload leads straight into the document view. No setup, no login for the\ndemo.\n5. Mobile-readable. Students use phones; layout must work at 390px width.\n1.3 Features\nP0 (must work before anything else)\n1. Upload and process a PDF. Drag and drop, progress bar, page count shown on\ncompletion.\n2. Ask with citations. Free-text question returns a short answer, one or more page\ncitations with quotes, a confidence label, or 'not found'.\n3. Risk scan. Lists deadlines, penalties, fees and unusual clauses from anywhere in the\ndocument, each with page, quote, severity and plain-language meaning.\n4. Saved documents. Home list of past documents; reopening shows previous questions\nand scan results without re-running AI.\nFine Print: PRD, TRD and Team Plan\nPage 2 of 11",
+      "wordCount": 264
+    },
+    {
+      "_id": "6c040d20-e4f2-4807-8fd3-088f5259b008",
+      "documentId": "4830950f-b711-4920-9313-bd38522ffdc1",
+      "pageNumber": 3,
+      "heading": "5.   Click citation to open PDF at that page   with the quote highlighted.",
+      "text": "P1 (only after P0 passes the test plan)\n5. Click citation to open PDF at that page with the quote highlighted.\n6. Severity filter and category chips (Deadline, Penalty, Fee, Exception, Unusual).\n7. Suggested questions generated per document (for example, 'What happens if I pay\nlate?').\nP2 (innovation points, cut first if late)\n8. Deadline timeline sorted by date.\n9. Export deadlines to calendar (.ics) and copy-as-checklist.\n10. Simple-language toggle for the answer.\n1.4 The 3-minute demo journey\n1. Upload the rulebook PDF and watch processing finish (20s).\n2. Ask a question with a clear answer; click the citation; the PDF jumps to the\nhighlighted page (40s).\n3. Ask something the document does not cover; show 'not found' (20s).\n4. Run the risk scan; show the planted penalty on page 31 and exception on page 38\n(60s).\n5. Reopen from saved documents; state what we deliberately left out (20s).\n6. Close on the thesis line (20s).\n1.5 Out of scope\nLogin and accounts, multi-document chat, OCR for scanned PDFs (we show a clear error),\nWord or image files, payments, legal advice claims, languages other than English.\n1.6 Acceptance criteria\n12 of 15 test questions correct with the right page; 3 of 3 not-in-document questions\nreturn 'not found'.\nBlind needle test: all 3 planted clauses appear in the scan with correct pages.\nEvery displayed quote exists on the cited page (verification passes, or the item is\nmarked unverified).\nFine Print: PRD, TRD and Team Plan\nPage 3 of 11",
+      "wordCount": 248
+    },
+    {
+      "_id": "acd38af1-07cb-498d-9dff-4c62d514d9e7",
+      "documentId": "4830950f-b711-4920-9313-bd38522ffdc1",
+      "pageNumber": 4,
+      "heading": "2.1 Architecture",
+      "text": "Upload to ready under 60 seconds for 50 pages; ask under 8 seconds; scan under 60\nseconds.\nNo unhandled error screens in the demo path.\nPart 2: TRD and API contract\n2.1 Architecture\nBrowser (React) talks to API server (Node or Python) which uses MongoDB and an LLM\nAPI. The PDF file lives on server disk.\nFlow: Upload leads to extract text per page, then detect headings, then store pages, then\nready. Ask leads to retrieve top pages, then LLM answers in JSON, then verify quotes,\nthen save. Scan leads to split into page windows, then parallel LLM calls with the clause\nchecklist, then merge and dedupe, then verify quotes, then save flags.\n2.2 Stack (pick what the team already knows; this is the default)\nFrontend: React with Vite and Tailwind; react-pdf (or pdf.js) for page viewing.\nBackend: Node with Express, or FastAPI. One language across the team if possible.\nDatabase: MongoDB (collections match your plan). Local or Atlas free tier.\nPDF text: pdfjs-dist or pdf-parse (Node), pdfplumber or PyMuPDF (Python). Must\nkeep text per page.\nLLM: one provider behind a single callLLM(prompt, schema) function so Naimur can\nswap prompts and schemas without touching the app.\nKeys: .env only, with .env.example committed. Never commit keys (Rule 6.3).\n2.3 Ingestion pipeline\n1. Validate: PDF type, size limit (20 MB), at least one page with text. Otherwise return\nNO_TEXT_LAYER .\n2. Extract text page by page, keep the 1-based page number printed by the PDF viewer,\nnot the footer number.\n3. Normalize whitespace, strip repeated headers and footers.\nFine Print: PRD, TRD and Team Plan\nPage 4 of 11",
+      "wordCount": 267
+    },
+    {
+      "_id": "93b7fa3d-2d19-4c08-9075-b9de0db9b379",
+      "documentId": "4830950f-b711-4920-9313-bd38522ffdc1",
+      "pageNumber": 5,
+      "heading": "4.   Detect headings with simple rules (short line, numbered, or ALL CAPS) and attach a",
+      "text": "4. Detect headings with simple rules (short line, numbered, or ALL CAPS) and attach a\nheading to each page.\n5. Store each page as its own record. Build a keyword index (BM25) in memory per\ndocument.\n6. Optional if time allows: embeddings per page for hybrid retrieval.\nWhy page-level storage: citations come from the page record itself, so page numbers can\nnever drift.\n2.4 Ask pipeline (citations or 'not found')\n1. Retrieve: top 8 pages by BM25 on the question plus its keywords; if embeddings\nexist, merge by rank. Also include pages whose heading matches the question.\n2. Answer: send the pages, each wrapped with its page number, and instruct the model:\nanswer only from these pages; quote exactly; if absent, return found false.\n3. Verify: check each returned quote appears (after whitespace normalization, fuzzy\nmatch above 90 percent) on the cited page. Drop citations that fail. If no citation\nsurvives, return found false.\n4. Save question, answer and citations to the document history.\nAnswer JSON from the model: { found: boolean, answer: string, confidence:\nhigh|medium|low, citations: [{ page: number, quote: string }] } .\n2.5 Risk scan pipeline (why needles are not missed)\nPure retrieval misses needles because a scan has no question to retrieve against. So the\nscan reads the whole document.\n1. Split pages into windows of 3 pages with 1 page overlap.\n2. For each window, call the LLM with the clause checklist (Shreya drafts it): deadlines\nand dates, penalties and fines, fees and charges, refund and forfeiture, termination\nand eviction, exceptions and exemptions, obligations with consequences, unusual or\none-sided clauses, notice periods.\n3. Run windows in parallel with a concurrency limit of 4. Stream progress ('Scanned 18 of\n42 pages').\n4. Each call returns flags: { category, severity: high|medium|low, page, quote,\nplain_meaning, action } .\nFine Print: PRD, TRD and Team Plan\nPage 5 of 11",
+      "wordCount": 311
+    },
+    {
+      "_id": "ae18aaa9-2497-43f4-99c9-643ab2d800bd",
+      "documentId": "4830950f-b711-4920-9313-bd38522ffdc1",
+      "pageNumber": 6,
+      "heading": "5.   Merge, dedupe by quote similarity, verify quotes against the page, sort by severity",
+      "text": "5. Merge, dedupe by quote similarity, verify quotes against the page, sort by severity\nthen page.\n6. Save flags and mark the scan complete.\nCost control: skip pages under 30 words; cache results by document hash so reopening\nnever re-calls the LLM.\n2.6 Data model (Prottoy)\ndocuments: _id, title, filename, pageCount, status\n(processing|ready|failed), fileHash, createdAt, scanStatus\npages: _id, documentId, pageNumber, heading, text, wordCount\nquestions: _id, documentId, question, found, answer, confidence,\ncitations[{page, quote, verified}], createdAt\nflags: _id, documentId, category, severity, page, quote, plainMeaning,\naction, verified, dueDate (optional ISO date)\nIndexes: pages(documentId, pageNumber) , flags(documentId, severity) ,\ndocuments(fileHash) . Seed script loads the rulebook result so the UI can be demoed\neven if the LLM is down.\n2.7 API contract\nBase path /api . JSON in and out. Frontend builds against a mock server that returns\nexactly these shapes.\nMethod and path Request Success response\nPOST /documents multipart file { id, title, status, pageCount }\nGET /documents none [{ id, title, pageCount, createdAt,\nflagCount, scanStatus }]\nGET /documents/:id none { id, title, status, pageCount,\nscanStatus, suggestedQuestions[] }\nGET /documents/:id/file none the PDF bytes\nFine Print: PRD, TRD and Team Plan\nPage 6 of 11",
+      "wordCount": 192
+    },
+    {
+      "_id": "36a43e25-5da9-4432-83aa-d0600c106c99",
+      "documentId": "4830950f-b711-4920-9313-bd38522ffdc1",
+      "pageNumber": 7,
+      "heading": "2.8 Error shape",
+      "text": "The frontend polls GET /scan every 2 seconds while running.\n2.8 Error shape\nAll errors return { error: { code, message, hint } } with a student-friendly\nmessage. Codes: INVALID_FILE , FILE_TOO_LARGE , NO_TEXT_LAYER (scanned PDF),\nDOC_NOT_FOUND , DOC_NOT_READY , EMPTY_QUESTION , LLM_TIMEOUT , LLM_BAD_JSON ,\nRATE_LIMITED . Backend retries LLM calls twice and repairs bad JSON once before\nreturning an error.\n2.9 AI rules\nTemperature 0 to 0.2 for ask and scan.\nStructured output only; validate every response against a schema; reject and retry on\nfailure.\nPrompts live in one prompts/ folder, versioned, so changes are visible in commits.\nNever trust model page numbers: the page comes from the page wrapper, and the\nquote must verify.\nLog question, retrieved pages and verdict for the eval.\nMethod and path Request Success response\nPOST /documents/:id/ask { question\n}\n{ id, found, answer, confidence,\ncitations[{ page, quote, verified }]\n}\nGET\n/documents/:id/questions\nnone list of saved questions\nPOST /documents/:id/scan none { scanStatus: running }\nGET /documents/:id/scan none { scanStatus, progress: { done, total\n}, flags[{ id, category, severity,\npage, quote, plainMeaning, action,\nverified, dueDate }] }\nDELETE /documents/:id none { deleted: true }\nFine Print: PRD, TRD and Team Plan\nPage 7 of 11",
+      "wordCount": 202
+    },
+    {
+      "_id": "c0cda69e-cb14-455a-9469-322dc6ec3183",
+      "documentId": "4830950f-b711-4920-9313-bd38522ffdc1",
+      "pageNumber": 8,
+      "heading": "2.10 Reliability and security",
+      "text": "2.10 Reliability and security\nTimeouts on every LLM call; the UI always shows a retry button.\nCap upload size and pages (for example 150 pages); reject others politely.\nSanitize filenames; store uploads outside the web root; no keys in the repo.\nTreat document text as untrusted: the prompt tells the model to ignore instructions\nfound inside the document.\nFallback: if the LLM fails during the demo, the seeded rulebook result still loads.\nPart 3: Work division by role\nPerson Owns Main deliverables Stretch\nAdeel\n(architect and\nAI lead)\nPipeline design,\nprompts, verification,\ncode review\nIngestion and retrieval\ndesign, ask and scan\nprompts with schemas,\nquote verification rule,\nfinal review of\ngenerated code\n10-question eval;\ndiagnose missed\nneedles and fix by\ndesign\nNaimur\n(frontend)\nAll screens and states Home with saved list,\nupload with progress,\ndocument view with\nAsk tab, Risk tab, PDF\nviewer pane, loading,\nempty and error states,\nmobile layout\nWrite one small\nLLM function;\nchange a prompt\nand schema alone\nProttoy\n(backend and\ndata)\nAPI, database, hygiene Express or FastAPI\nroutes per contract,\nupload handling, page\nstorage, MongoDB\nschemas and validation,\nseed data, Postman\ncollection, .gitignore,\nbranch rules\nOne endpoint with\na test; explain\nschema to team\nFine Print: PRD, TRD and Team Plan\nPage 8 of 11",
+      "wordCount": 210
+    },
+    {
+      "_id": "a52940b5-c9fd-4952-a4a4-d92ad41a64da",
+      "documentId": "4830950f-b711-4920-9313-bd38522ffdc1",
+      "pageNumber": 9,
+      "heading": "",
+      "text": "Handoffs that keep everyone unblocked\nAdeel and Prottoy agree the contract (Part 2.7) in the first hour and freeze it. Naimur\ngets a mock server from Prottoy within 30 minutes of the freeze.\nAdeel gives Prottoy the prompt files and schemas; Prottoy wires them into callLLM .\nShreya hands the test plan to Adeel at hour 3 so checkpoint 2 is tested, not assumed.\nAny contract change is posted in the team chat and updates the doc first.\nSprint timeline (8 hours)\nPerson Owns Main deliverables Stretch\nShreya\n(product, QA,\ndemo)\nRequirements and\nquality\nRequirements\nchecklist, PRD, 40+\npage planted-clause\ndocument, 15-question\ntest plan, bug log, task\nboard, demo script\nDraft the clause\nchecklist prompt;\nrun the demo\nHour Adeel Naimur Prottoy Shreya\n0 to 1 Pipeline spec,\ncontract draft\nWireframes of 3\nscreens\nRepo, env,\nschemas\nChecklist,\nPRD, task\nboard\n1 to 3 Ingestion,\nprompts, schemas\nShell, upload,\nsaved list on\nmock\nRoutes, DB,\npage storage\nPlanted\ndocument,\ntest plan\nCheckpoint 1\n(hour 3)\nOne AI call\nreturning valid\nJSON\nShell talks to\nmock\nDB saves a\ndocument\nTest plan\nhanded over\n3 to 5 Ask pipeline,\nverification, scan\nAsk tab,\ncitations, risk\nlist\nWire ask and\nscan endpoints\nRun tests, log\nbugs\nCheckpoint 2\n(hour 5)\nUpload, ask,\ncitation works\nend to end\nConnected to\nreal API\nSeed data\nready\nFirst scored\nrun\nFine Print: PRD, TRD and Team Plan\nPage 9 of 11",
+      "wordCount": 236
+    },
+    {
+      "_id": "209e1bc0-2440-450a-8e7e-02458472b1e7",
+      "documentId": "4830950f-b711-4920-9313-bd38522ffdc1",
+      "pageNumber": 10,
+      "heading": "15 known questions:   5 easy (single page), 5 hard (need two pages or a table), 5 not in",
+      "text": "Rule: from hour 6 onward, no new features. Only bugs and demo polish.\nGit discipline (Rule 6.3)\nFresh repo at start; small commits with clear messages; one branch per person, merge via\nshort pull requests; commit .env.example only; each person has visible commits.\nPart 4: Test plan and strengths scorecard\n15 known questions: 5 easy (single page), 5 hard (need two pages or a table), 5 not in\nthe document. Record expected page for each.\nPlanted clauses: penalty on page 31, exception on page 38, one third clause (for\nexample, a fee tucked in a footnote paragraph). Adeel does not see them in advance.\nScore: answer correct, page correct, quote verified, time taken.\nEval log columns: question, expected page, retrieved pages, result, fix idea. Use it to\ndecide design changes, not more code.\nKeep your 1 to 5 scorecard from the plan (speed, clarity, independence, catching\nproblems, handoff quality). Highest stretch scorer becomes the backup for that area.\nPart 5: Risks and cut list\nHour Adeel Naimur Prottoy Shreya\n5 to 7 Fix needle misses\nby design\nPDF jump,\npolish, errors\nFix integration\nbugs\nRetest,\nrehearse demo\n7 to 8 Freeze at hour 8 Final UI pass Deploy check Demo run-\nthrough\nRisk Mitigation\nScanned PDF with no text Clear NO_TEXT_LAYER error; test one in practice\nNeedle missed in scan Overlapping windows, full checklist, eval-driven\nfixes\nModel invents a quote Verification step drops or marks unverified\nFine Print: PRD, TRD and Team Plan\nPage 10 of 11",
+      "wordCount": 247
+    },
+    {
+      "_id": "4b15a2ab-6a04-40d3-9301-637d34a3e1f2",
+      "documentId": "4830950f-b711-4920-9313-bd38522ffdc1",
+      "pageNumber": 11,
+      "heading": "",
+      "text": "Remember: one reliable user journey beats five half-working features. Be ready to explain\nevery part of the pipeline to the judges (Rule 6.1).\nRisk Mitigation\nLLM slow or down on demo Timeouts, retries, seeded fallback result\nIntegration late Contract freeze, mock server, checkpoints\nScope creep P0 first; cut order: calendar export, timeline,\nsimple-language toggle, suggested questions\nFine Print: PRD, TRD and Team Plan\nPage 11 of 11",
+      "wordCount": 67
     }
   ],
   "questions": [
@@ -509,6 +614,74 @@
       "confidence": "low",
       "citations": [],
       "createdAt": "2026-11-30T18:30:40.811Z"
+    },
+    {
+      "_id": "54a15217-634b-4e4a-8a3d-ce2284eb19a8",
+      "id": "54a15217-634b-4e4a-8a3d-ce2284eb19a8",
+      "documentId": "seed-rulebook-doc-1",
+      "question": "What happens if I fail to vacate within 24 hours of notification?",
+      "found": true,
+      "answer": "According to page 31: Failure to vacate the premises within 24 hours of notification will incur a mandatory fine of $150 per day plus immediate forfeiture of the entire semester deposit.",
+      "confidence": "high",
+      "citations": [
+        {
+          "page": 31,
+          "quote": "Failure to vacate the premises within 24 hours of notification will incur a mandatory fine of $150 per day plus immediate forfeiture of the entire semester deposit.",
+          "verified": true
+        }
+      ],
+      "createdAt": "2026-12-01T18:24:30.557Z"
+    },
+    {
+      "_id": "6827ed86-abb9-4047-86e8-6383fa848d8d",
+      "id": "6827ed86-abb9-4047-86e8-6383fa848d8d",
+      "documentId": "seed-rulebook-doc-1",
+      "question": "What happens if I fail to vacate within 24 hours of notification?",
+      "found": true,
+      "answer": "According to page 31: Failure to vacate the premises within 24 hours of notification will incur a mandatory fine of $150 per day plus immediate forfeiture of the entire semester deposit.",
+      "confidence": "high",
+      "citations": [
+        {
+          "page": 31,
+          "quote": "Failure to vacate the premises within 24 hours of notification will incur a mandatory fine of $150 per day plus immediate forfeiture of the entire semester deposit.",
+          "verified": true
+        }
+      ],
+      "createdAt": "2026-12-01T18:26:37.186Z"
+    },
+    {
+      "_id": "f9ecc544-2d5c-4325-a03f-5afac1e07c77",
+      "id": "f9ecc544-2d5c-4325-a03f-5afac1e07c77",
+      "documentId": "seed-rulebook-doc-1",
+      "question": "What happens if I fail to vacate within 24 hours of notification?",
+      "found": true,
+      "answer": "According to page 31: Failure to vacate the premises within 24 hours of notification will incur a mandatory fine of $150 per day plus immediate forfeiture of the entire semester deposit.",
+      "confidence": "high",
+      "citations": [
+        {
+          "page": 31,
+          "quote": "Failure to vacate the premises within 24 hours of notification will incur a mandatory fine of $150 per day plus immediate forfeiture of the entire semester deposit.",
+          "verified": true
+        }
+      ],
+      "createdAt": "2026-12-01T18:26:56.198Z"
+    },
+    {
+      "_id": "577debfc-dceb-4f54-9e01-468b56d961aa",
+      "id": "577debfc-dceb-4f54-9e01-468b56d961aa",
+      "documentId": "seed-rulebook-doc-1",
+      "question": "What happens if I fail to vacate within 24 hours of notification?",
+      "found": true,
+      "answer": "According to page 31: Failure to vacate the premises within 24 hours of notification will incur a mandatory fine of $150 per day plus immediate forfeiture of the entire semester deposit.",
+      "confidence": "high",
+      "citations": [
+        {
+          "page": 31,
+          "quote": "Failure to vacate the premises within 24 hours of notification will incur a mandatory fine of $150 per day plus immediate forfeiture of the entire semester deposit.",
+          "verified": true
+        }
+      ],
+      "createdAt": "2026-12-01T18:27:40.665Z"
     }
   ],
   "flags": [
