@@ -447,6 +447,62 @@
       "confidence": "low",
       "citations": [],
       "createdAt": "2026-12-01T17:08:47.260Z"
+    },
+    {
+      "_id": "3def5b64-5a5f-4731-9e3e-4e1ed99b70d0",
+      "id": "3def5b64-5a5f-4731-9e3e-4e1ed99b70d0",
+      "documentId": "seed-rulebook-doc-1",
+      "question": "What is the fine for failing to vacate in 24 hours?",
+      "found": true,
+      "answer": "According to page 31: Failure to vacate the premises within 24 hours of notification will incur a mandatory fine of $150 per day plus immediate forfeiture of the entire semester deposit.",
+      "confidence": "high",
+      "citations": [
+        {
+          "page": 31,
+          "quote": "Failure to vacate the premises within 24 hours of notification will incur a mandatory fine of $150 per day plus immediate forfeiture of the entire semester deposit.",
+          "verified": true
+        }
+      ],
+      "createdAt": "2026-12-01T19:41:26.140Z"
+    },
+    {
+      "_id": "38832a5e-8aa6-4cc0-8cea-c2f2b6fafa0a",
+      "id": "38832a5e-8aa6-4cc0-8cea-c2f2b6fafa0a",
+      "documentId": "seed-rulebook-doc-1",
+      "question": "How do I register a helicopter on the residence hall roof?",
+      "found": false,
+      "answer": "Fine Print could not verify proof of this in the document. As per our core thesis, we never guess.",
+      "confidence": "low",
+      "citations": [],
+      "createdAt": "2026-12-01T19:41:26.145Z"
+    },
+    {
+      "_id": "3e150cbc-9f16-43ef-b282-70aeb5e3e7b5",
+      "id": "3e150cbc-9f16-43ef-b282-70aeb5e3e7b5",
+      "documentId": "seed-rulebook-doc-1",
+      "question": "What is the fine for failing to vacate in 24 hours?",
+      "found": true,
+      "answer": "According to page 31: Failure to vacate the premises within 24 hours of notification will incur a mandatory fine of $150 per day plus immediate forfeiture of the entire semester deposit.",
+      "confidence": "high",
+      "citations": [
+        {
+          "page": 31,
+          "quote": "Failure to vacate the premises within 24 hours of notification will incur a mandatory fine of $150 per day plus immediate forfeiture of the entire semester deposit.",
+          "verified": true
+        }
+      ],
+      "createdAt": "2026-12-01T20:15:11.089Z"
+    },
+    {
+      "_id": "aa63e1d7-571a-4248-8732-84a6fa37f0a8",
+      "id": "aa63e1d7-571a-4248-8732-84a6fa37f0a8",
+      "documentId": "seed-rulebook-doc-1",
+      "question": "How do I register a helicopter on the residence hall roof?",
+      "found": false,
+      "answer": "Fine Print could not verify proof of this in the document. As per our core thesis, we never guess.",
+      "confidence": "low",
+      "citations": [],
+      "createdAt": "2026-12-01T20:15:11.094Z"
     }
   ],
   "flags": [

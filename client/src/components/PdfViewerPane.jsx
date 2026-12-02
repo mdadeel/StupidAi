@@ -12,17 +12,21 @@ import {
   CheckCircle2,
   AlertCircle
 } from 'lucide-react';
+import pdfWorkerUrl from 'pdfjs-dist/build/pdf.worker.min.mjs?url';
 
-// Configure pdfjs worker
-pdfjsLib.GlobalWorkerOptions.workerSrc = `https://cdnjs.cloudflare.com/ajax/libs/pdf.js/${pdfjsLib.version}/pdf.worker.min.mjs`;
+// Configure pdfjs worker from the locally bundled pdfjs-dist package.
+// The previous cdnjs URL templated with pdfjsLib.version (6.5.438) does not
+// reliably serve that worker, so getDocument() failed in the browser.
+pdfjsLib.GlobalWorkerOptions.workerSrc = pdfWorkerUrl;
 
-export default function PdfViewerPane({ pdfUrl, targetPage = 1, highlightedQuote = '', documentTitle = 'Document' }) {
+export default function PdfViewerPane({ pdfUrl, targetPage = 1, highlightedQuote = '', documentTitle = 'Document', jumpNonce = 0 }) {
   const canvasRef = useRef(null);
   const containerRef = useRef(null);
 
   const [pdfDoc, setPdfDoc] = useState(null);
   const [currentPage, setCurrentPage] = useState(targetPage);
-  const [totalPages, setTotalPages] = useState(1);
+  const [pageInput, setPageInput] = useState(String(targetPage || 1));
+  const [totalPages, setTotalPages] = useState(null);
   const [zoom, setZoom] = useState(1.15);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
@@ -31,9 +35,13 @@ export default function PdfViewerPane({ pdfUrl, targetPage = 1, highlightedQuote
 
   // Load PDF document
   useEffect(() => {
+    if (!pdfUrl) return;
     let isCancelled = false;
     setLoading(true);
     setError(null);
+    setPdfDoc(null);
+    setTotalPages(null);
+    setPageText('');
 
     const loadingTask = pdfjsLib.getDocument(pdfUrl);
     loadingTask.promise.then(
@@ -41,6 +49,7 @@ export default function PdfViewerPane({ pdfUrl, targetPage = 1, highlightedQuote
         if (isCancelled) return;
         setPdfDoc(doc);
         setTotalPages(doc.numPages);
+        setCurrentPage(Math.min(Math.max(1, targetPage || 1), doc.numPages));
         setLoading(false);
       },
       (err) => {
@@ -53,69 +62,95 @@ export default function PdfViewerPane({ pdfUrl, targetPage = 1, highlightedQuote
 
     return () => {
       isCancelled = true;
+      // Destroying the loading task also destroys the loaded document,
+      // releasing its worker/memory when pdfUrl changes or on unmount.
+      loadingTask.destroy().catch(() => {});
     };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [pdfUrl]);
 
   // Synchronize targetPage from citations / risk flags
   useEffect(() => {
-    if (targetPage && targetPage >= 1 && targetPage <= totalPages) {
+    if (totalPages && targetPage && targetPage >= 1 && targetPage <= totalPages) {
       setCurrentPage(targetPage);
     }
-  }, [targetPage, totalPages]);
+  }, [targetPage, totalPages, jumpNonce]);
 
-  // Render current page onto canvas
   useEffect(() => {
-    if (!pdfDoc || !canvasRef.current) return;
+    setPageInput(String(currentPage));
+  }, [currentPage]);
 
+  // 1) Draw the current page on the canvas (only while the canvas is mounted)
+  useEffect(() => {
+    if (!pdfDoc || viewMode !== 'canvas') return;
+    let cancelled = false;
     let renderTask = null;
-    let isCancelled = false;
 
     pdfDoc.getPage(currentPage).then((page) => {
-      if (isCancelled) return;
+      if (cancelled) return;
+      const canvas = canvasRef.current;
+      if (!canvas) return;
 
       const viewport = page.getViewport({ scale: zoom });
-      const canvas = canvasRef.current;
-      const context = canvas.getContext('2d');
-
-      canvas.height = viewport.height;
       canvas.width = viewport.width;
+      canvas.height = viewport.height;
 
-      const renderContext = {
-        canvasContext: context,
-        viewport: viewport
-      };
-
-      renderTask = page.render(renderContext);
-
-      // Extract page text for highlight / search view
-      page.getTextContent().then((tc) => {
-        if (isCancelled) return;
-        const text = tc.items.map((it) => it.str).join(' ');
-        setPageText(text);
+      // pdfjs-dist v6: `canvas` is the primary render parameter;
+      // `canvasContext` is deprecated (kept only for backwards compat).
+      renderTask = page.render({ canvas, viewport });
+      renderTask.promise.catch((err) => {
+        if (err?.name !== 'RenderingCancelledException') {
+          console.warn('[PDF Render Note]:', err?.message);
+        }
       });
-
-      return renderTask.promise;
-    }).catch(err => {
-      if (err.name !== 'RenderingCancelledException') {
-        console.warn('[PDF Render Note]:', err.message);
-      }
+    }).catch((err) => {
+      if (!cancelled) console.error('[PDF getPage]', err);
     });
 
     return () => {
-      isCancelled = true;
-      if (renderTask) {
-        renderTask.cancel();
-      }
+      cancelled = true;
+      renderTask?.cancel();
     };
-  }, [pdfDoc, currentPage, zoom]);
+  }, [pdfDoc, currentPage, zoom, viewMode]);
+
+  // 2) Extract page text whatever the view mode, so the text view always works
+  useEffect(() => {
+    if (!pdfDoc) return;
+    let cancelled = false;
+    setPageText('');
+
+    pdfDoc.getPage(currentPage)
+      .then((page) => page.getTextContent())
+      .then((tc) => {
+        if (!cancelled) setPageText(tc.items.map((it) => it.str).join(' '));
+      })
+      .catch((err) => {
+        if (!cancelled) console.error('[PDF text]', err);
+      });
+
+    return () => { cancelled = true; };
+  }, [pdfDoc, currentPage]);
 
   const handlePrevPage = () => {
     setCurrentPage((prev) => Math.max(1, prev - 1));
   };
 
   const handleNextPage = () => {
+    if (!totalPages) return;
     setCurrentPage((prev) => Math.min(totalPages, prev + 1));
   };
+
+  const viewerReady = Boolean(pdfDoc) && !error;
+
+  const commitPageInput = () => {
+    const val = parseInt(pageInput, 10);
+    if (totalPages && val >= 1 && val <= totalPages) setCurrentPage(val);
+    else setPageInput(String(currentPage));
+  };
+
+  const quoteOnPage =
+    !!highlightedQuote && !!pageText &&
+    pageText.toLowerCase().includes(highlightedQuote.trim().toLowerCase());
 
   const handleZoomIn = () => setZoom((z) => Math.min(2.5, z + 0.15));
   const handleZoomOut = () => setZoom((z) => Math.max(0.6, z - 0.15));
@@ -140,7 +175,7 @@ export default function PdfViewerPane({ pdfUrl, targetPage = 1, highlightedQuote
           <div className="mb-4 p-3 bg-amber-50 border border-amber-200 rounded-lg text-amber-900 text-sm flex items-start gap-2">
             <CheckCircle2 className="w-4 h-4 text-amber-600 mt-0.5 shrink-0" />
             <div>
-              <span className="font-semibold">Cited Quote for Page {currentPage}:</span>
+              <span className="font-semibold">Cited Quote for Page {targetPage}:</span>
               <p className="mt-1 italic font-serif">"{highlightedQuote}"</p>
             </div>
           </div>
@@ -171,7 +206,7 @@ export default function PdfViewerPane({ pdfUrl, targetPage = 1, highlightedQuote
         <div className="flex items-center gap-2">
           <button
             onClick={handlePrevPage}
-            disabled={currentPage <= 1}
+            disabled={!totalPages || currentPage <= 1}
             className="p-1.5 rounded-lg border border-slate-200 hover:bg-slate-50 disabled:opacity-40 disabled:cursor-not-allowed text-slate-700 transition-colors"
             title="Previous Page"
           >
@@ -182,21 +217,22 @@ export default function PdfViewerPane({ pdfUrl, targetPage = 1, highlightedQuote
             <span>Page</span>
             <input
               type="number"
+              aria-label="Page number"
               min={1}
-              max={totalPages}
-              value={currentPage}
-              onChange={(e) => {
-                const val = parseInt(e.target.value, 10);
-                if (val >= 1 && val <= totalPages) setCurrentPage(val);
-              }}
-              className="w-10 text-center bg-white border border-slate-300 rounded text-slate-900 font-semibold focus:outline-none focus:ring-1 focus:ring-amber-500"
+              max={totalPages || undefined}
+              value={pageInput}
+              disabled={!totalPages}
+              onChange={(e) => setPageInput(e.target.value)}
+              onBlur={commitPageInput}
+              onKeyDown={(e) => { if (e.key === 'Enter') commitPageInput(); }}
+              className="w-10 text-center bg-white border border-slate-300 rounded text-slate-900 font-semibold focus:outline-none focus:ring-1 focus:ring-amber-500 disabled:opacity-40"
             />
-            <span className="text-slate-400">/ {totalPages}</span>
+            <span className="text-slate-500">/ {totalPages ?? '--'}</span>
           </div>
 
           <button
             onClick={handleNextPage}
-            disabled={currentPage >= totalPages}
+            disabled={!totalPages || currentPage >= totalPages}
             className="p-1.5 rounded-lg border border-slate-200 hover:bg-slate-50 disabled:opacity-40 disabled:cursor-not-allowed text-slate-700 transition-colors"
             title="Next Page"
           >
@@ -208,7 +244,7 @@ export default function PdfViewerPane({ pdfUrl, targetPage = 1, highlightedQuote
         {highlightedQuote && (
           <div className="hidden sm:flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-50 border border-amber-300 text-amber-900 text-xs font-medium shadow-xs">
             <span className="w-2 h-2 rounded-full bg-amber-500 animate-pulse" />
-            <span>Citation on Page {currentPage}</span>
+            <span>Citation on Page {targetPage}</span>
           </div>
         )}
 
@@ -216,7 +252,8 @@ export default function PdfViewerPane({ pdfUrl, targetPage = 1, highlightedQuote
           <div className="flex items-center bg-slate-50 p-1 rounded-lg border border-slate-200 text-xs">
             <button
               onClick={() => setViewMode('canvas')}
-              className={`px-2 py-1 rounded font-medium transition-colors ${
+              disabled={!viewerReady}
+              className={`px-2 py-1 rounded font-medium transition-colors disabled:opacity-40 disabled:cursor-not-allowed ${
                 viewMode === 'canvas' ? 'bg-white shadow-xs text-slate-900' : 'text-slate-500 hover:text-slate-700'
               }`}
             >
@@ -224,7 +261,8 @@ export default function PdfViewerPane({ pdfUrl, targetPage = 1, highlightedQuote
             </button>
             <button
               onClick={() => setViewMode('text')}
-              className={`px-2 py-1 rounded font-medium transition-colors ${
+              disabled={!viewerReady}
+              className={`px-2 py-1 rounded font-medium transition-colors disabled:opacity-40 disabled:cursor-not-allowed ${
                 viewMode === 'text' ? 'bg-white shadow-xs text-slate-900' : 'text-slate-500 hover:text-slate-700'
               }`}
             >
@@ -234,7 +272,8 @@ export default function PdfViewerPane({ pdfUrl, targetPage = 1, highlightedQuote
 
           <button
             onClick={handleZoomOut}
-            className="p-1.5 rounded-lg border border-slate-200 hover:bg-slate-50 text-slate-700 transition-colors"
+            disabled={!viewerReady}
+            className="p-1.5 rounded-lg border border-slate-200 hover:bg-slate-50 text-slate-700 transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
             title="Zoom Out"
           >
             <ZoomOut className="w-4 h-4" />
@@ -244,14 +283,16 @@ export default function PdfViewerPane({ pdfUrl, targetPage = 1, highlightedQuote
           </span>
           <button
             onClick={handleZoomIn}
-            className="p-1.5 rounded-lg border border-slate-200 hover:bg-slate-50 text-slate-700 transition-colors"
+            disabled={!viewerReady}
+            className="p-1.5 rounded-lg border border-slate-200 hover:bg-slate-50 text-slate-700 transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
             title="Zoom In"
           >
             <ZoomIn className="w-4 h-4" />
           </button>
           <button
             onClick={handleResetZoom}
-            className="p-1.5 rounded-lg border border-slate-200 hover:bg-slate-50 text-slate-700 transition-colors"
+            disabled={!viewerReady}
+            className="p-1.5 rounded-lg border border-slate-200 hover:bg-slate-50 text-slate-700 transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
             title="Reset Zoom"
           >
             <Maximize2 className="w-4 h-4" />
@@ -275,7 +316,7 @@ export default function PdfViewerPane({ pdfUrl, targetPage = 1, highlightedQuote
           <div className="flex-1 min-w-0">
             <div className="flex items-center gap-2">
               <span className="text-xs font-bold uppercase tracking-wider text-amber-800">
-                Verified Quote Proof • Page {currentPage}
+                Verified Quote Proof • Page {targetPage}
               </span>
             </div>
             <p className="text-xs text-amber-950 font-serif italic mt-0.5 truncate sm:whitespace-normal">
@@ -323,12 +364,14 @@ export default function PdfViewerPane({ pdfUrl, targetPage = 1, highlightedQuote
         {!loading && !error && viewMode === 'text' && (
           <div className="max-w-2xl w-full bg-white p-8 rounded-xl shadow-md border border-slate-200">
             <div className="border-b border-slate-100 pb-3 mb-4 flex items-center justify-between">
-              <span className="text-xs font-semibold text-slate-400 uppercase tracking-wider">
+              <span className="text-xs font-semibold text-slate-500 uppercase tracking-wider">
                 Page {currentPage} Extracted Text & Citation Verification
               </span>
-              <span className="text-xs font-medium text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200">
-                100% Verified
-              </span>
+              {highlightedQuote && (
+                quoteOnPage
+                  ? <span className="text-xs font-medium text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200">Quote found on this page</span>
+                  : <span className="text-xs font-medium text-slate-500">Quote not located in extracted text</span>
+              )}
             </div>
             {renderHighlightedText()}
           </div>

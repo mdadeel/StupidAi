@@ -1,4 +1,3 @@
-import path from 'fs';
 import { generateRulebookPdf, RULEBOOK_FILENAME, RULEBOOK_PATH } from './generateRulebookPdf.js';
 import { extractPdfPages } from '../services/pdf.js';
 import { dbStore } from '../models/store.js';

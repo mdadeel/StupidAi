@@ -37,9 +37,13 @@ export default function AskTab({
 
     try {
       const res = await askQuestion(documentId, q);
-      setCurrentResult(res);
+      // The ask API response has no `question` field, but App.jsx prepends
+      // this object to questionsHistory — include the question text so the
+      // new history card does not render with a blank title.
+      const resultWithQuestion = { ...res, question: res.question || q };
+      setCurrentResult(resultWithQuestion);
       if (onQuestionAnswered) {
-        onQuestionAnswered(res);
+        onQuestionAnswered(resultWithQuestion);
       }
     } catch (err) {
       console.error('[Ask Error]:', err);
@@ -235,25 +239,31 @@ export default function AskTab({
         {/* Saved Questions History */}
         {questionsHistory && questionsHistory.length > 0 && (
           <div className="space-y-3 pt-3 border-t border-slate-200">
-            <span className="text-xs font-bold text-slate-400 uppercase tracking-wider block">
+            <span className="text-xs font-bold text-slate-500 uppercase tracking-wider block">
               Previous Questions ({questionsHistory.length})
             </span>
             <div className="space-y-2">
               {questionsHistory.map((q, idx) => (
                 <div
-                  key={idx}
+                  key={q.id || idx}
+                  role="button"
+                  tabIndex={0}
                   onClick={() => setCurrentResult(q)}
+                  onKeyDown={activateOnKey(() => setCurrentResult(q))}
                   className="p-3 bg-white hover:bg-slate-50 border border-slate-200 rounded-xl text-left cursor-pointer transition-colors shadow-2xs"
                 >
                   <div className="flex items-center justify-between text-xs mb-1">
-                    <span className="font-semibold text-slate-800 line-clamp-1">{q.question}</span>
-                    <span className={`text-[10px] px-1.5 py-0.5 rounded font-medium ${
+                    <span className="font-semibold text-slate-800 line-clamp-1" title={q.question}>{q.question}</span>
+                    <span className={`text-[10px] px-1.5 py-0.5 rounded font-medium shrink-0 ${
                       q.found ? 'bg-emerald-50 text-emerald-700' : 'bg-slate-100 text-slate-500'
                     }`}>
                       {q.found ? `${q.citations?.length || 0} citations` : 'Not Found'}
                     </span>
                   </div>
-                  <p className="text-xs text-slate-500 line-clamp-2">{q.answer}</p>
+                  <p className="text-xs text-slate-500 line-clamp-2" title={q.answer}>{q.answer}</p>
+                  <span className="mt-1.5 inline-flex items-center gap-0.5 text-[11px] font-medium text-amber-700">
+                    View full answer <ChevronRight className="w-3 h-3" />
+                  </span>
                 </div>
               ))}
             </div>

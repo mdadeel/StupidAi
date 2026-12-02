@@ -5,6 +5,10 @@
     @apply bg-slate-50 text-slate-900 antialiased selection:bg-amber-200 selection:text-amber-950;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   }
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]) {
+    cursor: pointer;
+  }
 }
 
 /* Custom Highlight animation for cited quotes in PDF viewer */
