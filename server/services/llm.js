@@ -71,14 +71,14 @@ export function extractAndParseJSON(rawText) {
  * Supports Gemini API (default), OpenAI, or local heuristic fallback
  */
 export async function callLLM(prompt, schema = null, options = {}) {
-  const timeoutMs = options.timeout || 15000;
   const retries = options.retries !== undefined ? options.retries : 2;
 
+  const explicitProvider = (process.env.LLM_PROVIDER || '').toLowerCase();
   const useOllama =
-    process.env.LLM_PROVIDER === 'ollama' ||
-    Boolean(process.env.OLLAMA_MODEL) ||
-    Boolean(process.env.OLLAMA_BASE_URL) ||
-    (!process.env.SAMBANOVA_API_KEY && !process.env.GEMINI_API_KEY && !process.env.OPENAI_API_KEY);
+    explicitProvider === 'ollama' ||
+    (!explicitProvider && !process.env.GEMINI_API_KEY && !process.env.OPENAI_API_KEY) ||
+    (!explicitProvider && Boolean(process.env.SAMBANOVA_API_KEY));
+  const timeoutMs = options.timeout || (useOllama ? 60000 : 15000);
   const sambanovaKey = process.env.SAMBANOVA_API_KEY;
   const geminiKey = process.env.GEMINI_API_KEY;
   const openaiKey = process.env.OPENAI_API_KEY;
