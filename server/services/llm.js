@@ -1,5 +1,10 @@
 import dotenv from 'dotenv';
-dotenv.config();
+import path from 'path';
+import { fileURLToPath } from 'url';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+dotenv.config({ path: path.resolve(__dirname, '..', '..', '.env') });
 
 /**
  * Attempts to safely extract and repair JSON from model output
@@ -69,12 +74,15 @@ export async function callLLM(prompt, schema = null, options = {}) {
   const timeoutMs = options.timeout || 15000;
   const retries = options.retries !== undefined ? options.retries : 2;
 
+  const sambanovaKey = process.env.SAMBANOVA_API_KEY;
   const geminiKey = process.env.GEMINI_API_KEY;
   const openaiKey = process.env.OPENAI_API_KEY;
 
   for (let attempt = 0; attempt <= retries; attempt++) {
     try {
-      if (geminiKey) {
+      if (sambanovaKey) {
+        return await callSambaNova(prompt, sambanovaKey, timeoutMs);
+      } else if (geminiKey) {
         return await callGemini(prompt, geminiKey, timeoutMs);
       } else if (openaiKey) {
         return await callOpenAI(prompt, openaiKey, timeoutMs);
@@ -86,7 +94,7 @@ export async function callLLM(prompt, schema = null, options = {}) {
       if (attempt === retries) {
         console.error(`[LLM Error after ${retries + 1} attempts]:`, err.message);
         // If external API failed, fallback gracefully to local engine for uninterrupted demo
-        if (geminiKey || openaiKey) {
+        if (sambanovaKey || geminiKey || openaiKey) {
           console.warn('[LLM] Falling back to intelligent local fallback engine.');
           return callLocalFallback(prompt, schema);
         }
@@ -140,6 +148,54 @@ async function callGemini(prompt, apiKey, timeoutMs) {
 
     const data = await res.json();
     const candidateText = data.candidates?.[0]?.content?.parts?.[0]?.text;
+    return extractAndParseJSON(candidateText);
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+/**
+ * Call SambaNova OpenAI-compatible API
+ */
+async function callSambaNova(prompt, apiKey, timeoutMs) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
+
+  const baseUrl = (process.env.SAMBANOVA_BASE_URL || 'https://api.sambanova.ai/v1').replace(/\/+$/, '');
+  const modelName = process.env.SAMBANOVA_MODEL || 'MiniMax-M3.1-Flash';
+  const url = `${baseUrl}/chat/completions`;
+
+  try {
+    const res = await fetch(url, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'Authorization': `Bearer ${apiKey}`
+      },
+      body: JSON.stringify({
+        model: modelName,
+        messages: [{ role: 'user', content: prompt }],
+        temperature: 0.1,
+        response_format: { type: 'json_object' }
+      }),
+      signal: controller.signal
+    });
+
+    clearTimeout(timer);
+
+    if (!res.ok) {
+      const errText = await res.text();
+      if (res.status === 429) {
+        const error = new Error('Rate limit exceeded');
+        error.code = 'RATE_LIMITED';
+        error.hint = 'API rate limit reached. Please wait a few seconds.';
+        throw error;
+      }
+      throw new Error(`SambaNova API error ${res.status}: ${errText}`);
+    }
+
+    const data = await res.json();
+    const candidateText = data.choices?.[0]?.message?.content;
     return extractAndParseJSON(candidateText);
   } finally {
     clearTimeout(timer);
