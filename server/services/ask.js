@@ -50,7 +50,21 @@ export async function answerQuestion(documentId, questionText) {
 
   // 1. Retrieve top 8 pages using BM25
   const index = getOrBuildBM25Index(documentId);
-  const retrievedPages = index.search(cleanQuestion, 8);
+  let retrievedPages = index.search(cleanQuestion, 8);
+
+  // For document overview/meta questions, prioritize the opening/overview pages
+  const isOverviewQuestion = /\b(purpose|overview|summary|summarize|about|topic|subject|introduction|scope|goal|main\s+idea)\b/i.test(cleanQuestion);
+  if (isOverviewQuestion) {
+    const openingPages = dbStore
+      .getPages(documentId)
+      .filter((p) => p.text && p.text.trim().length > 0)
+      .slice(0, 4);
+    const seen = new Set(openingPages.map((p) => p.pageNumber));
+    retrievedPages = [
+      ...openingPages,
+      ...retrievedPages.filter((p) => !seen.has(p.pageNumber))
+    ].slice(0, 8);
+  }
 
   if (retrievedPages.length === 0) {
     const saved = dbStore.createQuestion({
@@ -98,6 +112,13 @@ export async function answerQuestion(documentId, questionText) {
         });
       }
     }
+  }
+
+  // Reject false positives where the model states the topic is not mentioned
+  const isNegativeAnswer = /\b(no mention|not mentioned|does not mention|doesn't mention|not stated|not found|no information|cannot find|could not find|not specified|not addressed)\b/i.test(answer);
+  if (!found || isNegativeAnswer) {
+    found = false;
+    verifiedCitations.length = 0;
   }
 
   // Drop citations that fail verification.

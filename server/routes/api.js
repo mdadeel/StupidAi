@@ -198,6 +198,9 @@ router.post('/documents/:id/ask', async (req, res) => {
     const result = await answerQuestion(req.params.id, question);
     return res.json({
       id: result.id,
+      // Non-breaking addition: the saved record already stores the question
+      // text; returning it lets the client show it in history immediately.
+      question: result.question,
       found: result.found,
       answer: result.answer,
       confidence: result.confidence,

@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import Navbar from './components/Navbar';
 import UploadZone from './components/UploadZone';
 import DocumentList from './components/DocumentList';
+import LandingFeatures from './components/LandingFeatures';
 import PdfViewerPane from './components/PdfViewerPane';
 import AskTab from './components/AskTab';
 import RiskScanTab from './components/RiskScanTab';
@@ -39,6 +40,7 @@ export default function App() {
   // Interactive PDF viewer target page & quote to highlight
   const [targetPage, setTargetPage] = useState(1);
   const [highlightedQuote, setHighlightedQuote] = useState('');
+  const [jumpNonce, setJumpNonce] = useState(0);
 
   // Cached data for active document
   const [questionsHistory, setQuestionsHistory] = useState([]);
@@ -88,6 +90,7 @@ export default function App() {
   const handleCitationClick = (pageNumber, quote) => {
     setTargetPage(Number(pageNumber));
     setHighlightedQuote(quote || '');
+    setJumpNonce((n) => n + 1);
     // On mobile, auto-switch to PDF view
     if (window.innerWidth < 768) {
       setMobileView('pdf');
@@ -113,7 +116,7 @@ export default function App() {
       />
 
       {/* Main Container */}
-      <main className="flex-1 flex flex-col max-w-7xl w-full mx-auto p-4 sm:p-6 overflow-hidden">
+      <main className={`flex-1 flex flex-col max-w-7xl w-full mx-auto p-4 sm:p-6 ${activeDocumentId ? 'overflow-hidden' : 'overflow-y-auto'}`}>
         {!activeDocumentId ? (
           /* ================= SCREEN 1: HOME & UPLOAD ================= */
           <div className="max-w-4xl mx-auto w-full space-y-8 py-4">
@@ -148,6 +151,9 @@ export default function App() {
               onSelectDocument={handleSelectDocument}
               onDocumentDeleted={() => loadDocuments()}
             />
+
+            {/* Features & How It Works */}
+            <LandingFeatures />
           </div>
         ) : (
           /* ================= SCREEN 2 & 3: DOCUMENT WORKSPACE ================= */
@@ -156,6 +162,7 @@ export default function App() {
             <div className="md:hidden flex items-center bg-slate-200/80 p-1 rounded-xl mb-3 shrink-0">
               <button
                 onClick={() => setMobileView('details')}
+                aria-pressed={mobileView === 'details'}
                 className={`flex-1 py-1.5 rounded-lg text-xs font-bold transition-colors ${
                   mobileView === 'details' ? 'bg-white shadow-xs text-slate-900' : 'text-slate-600'
                 }`}
@@ -164,11 +171,12 @@ export default function App() {
               </button>
               <button
                 onClick={() => setMobileView('pdf')}
+                aria-pressed={mobileView === 'pdf'}
                 className={`flex-1 py-1.5 rounded-lg text-xs font-bold transition-colors ${
                   mobileView === 'pdf' ? 'bg-white shadow-xs text-slate-900' : 'text-slate-600'
                 }`}
               >
-                PDF Viewer (Page {targetPage})
+                PDF Viewer
               </button>
             </div>
 
@@ -179,8 +187,10 @@ export default function App() {
                 mobileView === 'details' ? 'flex' : 'hidden md:flex'
               }`}>
                 {/* Left Navigation Tabs */}
-                <div className="flex items-center border-b border-slate-200 bg-slate-50 px-2 pt-2 gap-1 shrink-0">
+                <div role="tablist" className="flex items-center border-b border-slate-200 bg-slate-50 px-2 pt-2 gap-1 shrink-0">
                   <button
+                    role="tab"
+                    aria-selected={activeTab === 'ask'}
                     onClick={() => setActiveTab('ask')}
                     className={`flex items-center gap-1.5 px-3 py-2.5 rounded-t-xl text-xs font-bold border-t-2 transition-all ${
                       activeTab === 'ask'
@@ -193,6 +203,8 @@ export default function App() {
                   </button>
 
                   <button
+                    role="tab"
+                    aria-selected={activeTab === 'risk'}
                     onClick={() => setActiveTab('risk')}
                     className={`flex items-center gap-1.5 px-3 py-2.5 rounded-t-xl text-xs font-bold border-t-2 transition-all ${
                       activeTab === 'risk'
@@ -205,6 +217,8 @@ export default function App() {
                   </button>
 
                   <button
+                    role="tab"
+                    aria-selected={activeTab === 'timeline'}
                     onClick={() => setActiveTab('timeline')}
                     className={`flex items-center gap-1.5 px-3 py-2.5 rounded-t-xl text-xs font-bold border-t-2 transition-all ${
                       activeTab === 'timeline'
@@ -257,6 +271,7 @@ export default function App() {
                   targetPage={targetPage}
                   highlightedQuote={highlightedQuote}
                   documentTitle={activeDocument?.title}
+                  jumpNonce={jumpNonce}
                 />
               </div>
             </div>

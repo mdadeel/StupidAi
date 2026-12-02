@@ -1,4 +1,5 @@
 import React, { useState, useRef } from 'react';
+import { activateOnKey } from '../utils/a11y';
 import { 
   UploadCloud, 
   FileText, 
@@ -86,10 +87,15 @@ export default function UploadZone({ onDocumentReady, onSelectSeedDoc }) {
     <div className="space-y-4">
       {/* Drag & Drop Card */}
       <div
+        role="button"
+        tabIndex={uploading ? -1 : 0}
+        aria-disabled={uploading}
+        aria-label="Upload a PDF"
         onDragOver={handleDragOver}
         onDragLeave={handleDragLeave}
         onDrop={handleDrop}
         onClick={() => !uploading && fileInputRef.current?.click()}
+        onKeyDown={activateOnKey(() => !uploading && fileInputRef.current?.click())}
         className={`relative border-2 border-dashed rounded-3xl p-8 sm:p-10 text-center cursor-pointer transition-all ${
           isDragging
             ? 'border-amber-500 bg-amber-50/60 scale-[1.01]'
